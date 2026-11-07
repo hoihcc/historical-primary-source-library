@@ -1,0 +1,69 @@
+name: Validate and preserve research archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'articles/**'
+      - 'sources/**'
+      - 'article-integrations/**'
+      - 'research/imports/**'
+      - 'scripts/**'
+      - 'requirements.txt'
+      - '.github/workflows/archive-pipeline.yml'
+  pull_request:
+    paths:
+      - 'articles/**'
+      - 'sources/**'
+      - 'article-integrations/**'
+      - 'research/imports/**'
+      - 'scripts/**'
+      - 'requirements.txt'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 11 * * 0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audit-build-and-archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install HTML parser
+        run: python -m pip install -r requirements.txt
+      - name: Prune legacy pre-final article imports
+        run: python scripts/prune_legacy_drafts.py
+      - name: Build archive and verify English editions
+        run: python scripts/build_all.py
+      - name: Detect accidental changes to preserved originals
+        run: python scripts/validate_archive.py
+      - name: Verify archive generation and intake integrity
+        run: python -m unittest discover -s tests -v
+      - name: Retrieve linked historical English witnesses to a private review queue
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: python scripts/capture_english_witnesses.py
+      - name: Preserve approved finals, clean legacy imports, and update indexes
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "HOIHCC Archive Automation"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- articles/records articles/private-review data site independent-site research
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive: preserve approved finals and source indexes"
+            git push origin HEAD:main
+          else
+            echo "Archive and generated files are already current."
+          fi
