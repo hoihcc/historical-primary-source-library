@@ -154,6 +154,7 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--id',action='append',default=[],help='Curated source ID(s) to ingest')
     parser.add_argument('--all-curated',action='store_true',help='Also recheck already verified sources')
+    parser.add_argument('--max-targets',type=int,default=8,help='Maximum remote websites per run (default 8; never limits research or catalog size)')
     parser.add_argument('--offline-fixture',help='Local HTML fixture for test runs, never a real verification')
     args=parser.parse_args()
     curated=[]
@@ -162,6 +163,12 @@ def main():
         if args.id and record['id'] not in args.id:continue
         if not args.id and not args.all_curated and record.get('full_text_status')=='complete':continue
         curated.append(record)
+    # Bound network time and Free Actions usage per job; linked records remain
+    # in the catalog even if their witness has not been fetched yet.
+    if not args.id:
+        curated.sort(key=lambda x:(x['id'].startswith('linked-'),
+                                   (OUTPUT/x['id']/'capture.json').exists(),x['id']))
+        curated=curated[:max(0,args.max_targets)]
     if args.offline_fixture:
         body=Path(args.offline_fixture).read_bytes()
         fake=lambda url:(body,url,'text/html')

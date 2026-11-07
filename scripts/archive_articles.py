@@ -46,12 +46,21 @@ def content_fingerprint(path: Path) -> str:
     article=soup.find('article')
     if article is None: raise ValueError(f'No article root in {path}')
     for tag in article.select('a[data-hsl-source]'):
-        # Only omit small, visibly labeled navigation controls; do not allow
-        # arbitrary document language to disappear from a technical diff.
+        # The original contextual "Read source" controls were inserted *after*
+        # article paragraphs and are not part of the approved prose. Historical
+        # hyperlinks already PRESENT inside a paragraph now gain popup attributes
+        # without changing their visible words: they MUST remain in the digest.
+        if tag.get('data-hsl-route-kind') == 'body-historical-text':
+            continue
         label=' '.join(tag.get_text(' ',strip=True).split())
-        if len(label)>100 or not re.match(r'^(Read|Source edition|View|Open)\b',label,re.I):
-            raise ValueError(f'Non-navigation text under a source-viewer anchor: {label[:110]}')
-        tag.decompose()
+        url=tag.get('href','')
+        if (('historical-primary-source-library.pages.dev/source/' in url or url.startswith('/source/'))
+                and len(label)<=100
+                and re.match(r'^(Read|Source edition|View|Open)\b',label,re.I)):
+            tag.decompose()
+            continue
+        # Do not make an arbitrary existing historical citation disappear
+        # from the editorial integrity comparison just because it has a modal.
     for tag in article.find_all(['script','style']): tag.decompose()
     return ' '.join(article.get_text(' ',strip=True).split())
 

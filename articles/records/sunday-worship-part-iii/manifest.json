@@ -4,12 +4,12 @@
   "square_url": null,
   "publication_status": "archive_only",
   "current_revision": "Sunday_Worship_Part_III_With_Historical_Source_Viewer.html",
-  "sha256": "7b21c878b62e543924c7a95976c2e223d42f276bc44df83bc84dd06508860c6e",
+  "sha256": "b62627da385ede286aa51c93ca8ad12e23cab3a6d4fa48598398d2620b83db12",
   "revisions": [
     {
       "filename": "Sunday_Worship_Part_III_With_Historical_Source_Viewer.html",
-      "sha256": "7b21c878b62e543924c7a95976c2e223d42f276bc44df83bc84dd06508860c6e",
-      "bytes": 526832,
+      "sha256": "b62627da385ede286aa51c93ca8ad12e23cab3a6d4fa48598398d2620b83db12",
+      "bytes": 532486,
       "is_current": true,
       "classification": "technical_improvement",
       "heading_count": 25,

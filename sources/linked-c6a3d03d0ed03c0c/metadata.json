@@ -1,0 +1,29 @@
+{
+  "id": "linked-c6a3d03d0ed03c0c",
+  "title": "Lateran IV, Canon 3",
+  "author": "Attribution requires edition review",
+  "date": "Date requires edition review",
+  "period": "Edition review pending",
+  "document_type": "Linked historical text — bibliographic record",
+  "passage": "Ecclesiastical violence and legislation directed against Jews",
+  "citation": "Article-linked historical text: Lateran IV, Canon 3; publication and translator metadata require verification.",
+  "original_urls": [
+    "https://sourcebooks.web.fordham.edu/source/lat4-c3.asp"
+  ],
+  "subjects": [
+    "Linked historical texts",
+    "Research intake"
+  ],
+  "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+  "full_text_status": "pending",
+  "review_status": "linked_edition_unverified",
+  "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+  "english_edition": {
+    "source_url": "https://sourcebooks.web.fordham.edu/source/lat4-c3.asp",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "context_notes": [
+    "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+  ]
+}

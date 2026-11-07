@@ -1,0 +1,29 @@
+{
+  "id": "linked-8f6f7f5c0bfae6c8",
+  "title": "Sumerian composition",
+  "author": "Attribution requires edition review",
+  "date": "Date requires edition review",
+  "period": "Edition review pending",
+  "document_type": "Linked historical text — bibliographic record",
+  "passage": "The divine network surrounding Šamaš, Ištar, and Tammuz",
+  "citation": "Article-linked historical text: Sumerian composition; publication and translator metadata require verification.",
+  "original_urls": [
+    "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?charenc=j&text=t.4.08.01"
+  ],
+  "subjects": [
+    "Linked historical texts",
+    "Research intake"
+  ],
+  "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+  "full_text_status": "pending",
+  "review_status": "linked_edition_unverified",
+  "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+  "english_edition": {
+    "source_url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?charenc=j&text=t.4.08.01",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "context_notes": [
+    "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+  ]
+}

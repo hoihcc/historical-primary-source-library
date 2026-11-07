@@ -4,12 +4,12 @@
   "square_url": null,
   "publication_status": "archive_only",
   "current_revision": "Halloween_Part_I_With_Historical_Source_Viewer.html",
-  "sha256": "ed5567d4722c0f8b3cca8a6efa5968346b4fedf6d82bc044270b9ff4aff17c31",
+  "sha256": "8c676d2cc9d8903ac33714017540ad624631fe251ed11ef58143f0523e4175f3",
   "revisions": [
     {
       "filename": "Halloween_Part_I_With_Historical_Source_Viewer.html",
-      "sha256": "ed5567d4722c0f8b3cca8a6efa5968346b4fedf6d82bc044270b9ff4aff17c31",
-      "bytes": 456847,
+      "sha256": "8c676d2cc9d8903ac33714017540ad624631fe251ed11ef58143f0523e4175f3",
+      "bytes": 459875,
       "is_current": true,
       "classification": "technical_improvement",
       "heading_count": 16,
