@@ -1,0 +1,38 @@
+{
+  "id": "cassius-dio-roman-history-37",
+  "title": "Cassius Dio, Roman History, Book XXXVII",
+  "author": "Cassius Dio",
+  "date": "Early third century CE; English translation 1914",
+  "period": "Roman imperial historiography",
+  "document_type": "Ancient historical narrative — published English translation",
+  "passage": "Book XXXVII, particularly §§18–19",
+  "citation": "Cassius Dio, Roman History, Book XXXVII, §§18–19; translated by Earnest Cary, Loeb Classical Library, volume III (1914). Text hosted by LacusCurtius, University of Chicago.",
+  "original_urls": [
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37%2A.html",
+    "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/37*.html"
+  ],
+  "subjects": [
+    "Roman history",
+    "Planetary week",
+    "Day of the Sun",
+    "Judea"
+  ],
+  "rights": "The 1914 Earnest Cary English translation is reported as public domain by the edition host. This repository has not yet verified and deposited the complete Book XXXVII transcription; consult the original edition linked below.",
+  "full_text_status": "pending",
+  "review_status": "linked_edition_unverified",
+  "provenance_note": "LacusCurtius identifies the Loeb Classical Library, volume III (1914), English translation of Earnest Cary and cautions that its web transcription of this book has not yet been fully proofread. This catalog record does not represent an independently verified full transcription.",
+  "english_edition": {
+    "title": "Roman History",
+    "series": "Loeb Classical Library",
+    "volume": "III",
+    "translator": "Earnest Cary",
+    "publication_year": 1914,
+    "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37%2A.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Book XXXVII, especially §§18–19",
+    "verified_against_source": false
+  },
+  "context_notes": [
+    "Original page provides the complete English Book XXXVII, including the cited discussion in §§18–19. The archive will display it here only after edition-specific transcription verification; meanwhile use the original edition link."
+  ]
+}

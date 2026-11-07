@@ -1,0 +1,29 @@
+{
+  "id": "linked-0f360bc00adc65cc",
+  "title": "Linked historical text — celt.ucc.ie/published/T100054/text017.html",
+  "author": "Attribution requires edition review",
+  "date": "Date requires edition review",
+  "period": "Edition review pending",
+  "document_type": "Linked historical text — bibliographic record",
+  "passage": "CHAPTER X Geoffrey Keating And The Recurring Samhain Tribute",
+  "citation": "Article-linked historical text: Linked historical text — celt.ucc.ie/published/T100054/text017.html; publication and translator metadata require verification.",
+  "original_urls": [
+    "https://celt.ucc.ie/published/T100054/text017.html"
+  ],
+  "subjects": [
+    "Linked historical texts",
+    "Research intake"
+  ],
+  "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+  "full_text_status": "pending",
+  "review_status": "linked_edition_unverified",
+  "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+  "english_edition": {
+    "source_url": "https://celt.ucc.ie/published/T100054/text017.html",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "context_notes": [
+    "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+  ]
+}

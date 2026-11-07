@@ -94,7 +94,19 @@
     node.append(el('p','hsl-source-note',`Edition and rights: ${doc.rights || 'See source record.'}`));
     const acts=el('div','hsl-source-actions');
     appendLink(acts,'View in Historical Library ↗',new URL(`source/${id}/`,base).href);
-    for(const url of (doc.original_urls || []).slice(0,2))appendLink(acts,'Original edition ↗',url);
+    const witnessed = new Set();
+    const editionUrl = doc.english_edition?.source_url;
+    if (editionUrl && safeUrl(editionUrl)) {
+      appendLink(acts,'Original source edition ↗',editionUrl);
+      witnessed.add(safeUrl(editionUrl));
+    }
+    for (const url of (doc.original_urls || [])) {
+      const safe = safeUrl(url);
+      if (!safe || witnessed.has(safe)) continue;
+      witnessed.add(safe);
+      const host = new URL(safe).hostname.replace(/^www\./,'');
+      appendLink(acts,`Source witness: ${host} ↗`,safe);
+    }
     node.append(acts);
   }
   async function open(id, link) {

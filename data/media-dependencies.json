@@ -223,19 +223,6 @@
     "instruction": "Local mirror only after rights verification; never assume remote media is freely reusable."
   },
   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Inscription_on_the_Vatican_obelisk.jpg/960px-Inscription_on_the_Vatican_obelisk.jpg",
-    "articles": [
-      "sunday-worship-part-iii"
-    ],
-    "revisions": [
-      "Sunday_Worship_Part_III_With_Historical_Source_Viewer.html"
-    ],
-    "mentions": 1,
-    "preservation_status": "remote_asset_not_mirrored",
-    "rights_status": "not_assessed",
-    "instruction": "Local mirror only after rights verification; never assume remote media is freely reusable."
-  },
-  {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Detail%2C_Sun_God_Tablet_from_Sippar%2C_Iraq%2C_9th_century_BCE._British_Museum.jpg",
     "articles": [
       "sunday-worship-part-iii"
@@ -263,6 +250,19 @@
   },
   {
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Christus_Sol_Invictus.jpeg",
+    "articles": [
+      "sunday-worship-part-iii"
+    ],
+    "revisions": [
+      "Sunday_Worship_Part_III_With_Historical_Source_Viewer.html"
+    ],
+    "mentions": 1,
+    "preservation_status": "remote_asset_not_mirrored",
+    "rights_status": "not_assessed",
+    "instruction": "Local mirror only after rights verification; never assume remote media is freely reusable."
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Inscription_on_the_Vatican_obelisk.jpg/960px-Inscription_on_the_Vatican_obelisk.jpg",
     "articles": [
       "sunday-worship-part-iii"
     ],

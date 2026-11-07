@@ -1,0 +1,24 @@
+{
+  "id": "linked-0e568786c2c60fb4",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-1000-to-modernity/paul-iv",
+  "resolved_source_url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-1000-to-modernity/paul-iv",
+  "source_page_title": "Cum Nimis Absurdum [\"Since it is completely senseless ...\"]",
+  "edition_claim": {
+    "source_url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-1000-to-modernity/paul-iv",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html",
+  "response_sha256": "6031db4e3b3f5c260486a77711a5df0ccfa15a073e8de70aa33924c8ef25fe8f",
+  "text_sha256": "1cec00e547ce5b311c03df8287c10ad2de621bad348192bb763b0a26f0a64fdb",
+  "bytes_received": 71106,
+  "text_characters": 13637,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-07T22:04:58.636647+00:00"
+}

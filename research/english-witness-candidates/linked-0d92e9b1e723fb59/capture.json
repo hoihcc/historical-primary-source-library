@@ -1,0 +1,24 @@
+{
+  "id": "linked-0d92e9b1e723fb59",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D4%3Achapter%3D4%3Asection%3D5",
+  "resolved_source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D4%3Achapter%3D4%3Asection%3D5",
+  "source_page_title": "Strabo, \nGeography,\nBOOK IV., CHAPTER IV., section 5",
+  "edition_claim": {
+    "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D4%3Achapter%3D4%3Asection%3D5",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html;charset=UTF-8",
+  "response_sha256": "73ecdeb1456626ebf02d31878f90cdce67f928d3160919ece02deb32477d0d08",
+  "text_sha256": "21b898a0b421ec5104984b84e9a82c51e82954c67e54f46dba001e2279e88b2a",
+  "bytes_received": 292739,
+  "text_characters": 883,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-07T22:04:58.107115+00:00"
+}

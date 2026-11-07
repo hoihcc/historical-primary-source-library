@@ -46,6 +46,44 @@
     "transcription_integrity_sha256": "19e4ae1da916f89a693bf660095263f4f1c60614794d885afb2a876570e72213"
   },
   {
+    "id": "cassius-dio-roman-history-37",
+    "title": "Cassius Dio, Roman History, Book XXXVII",
+    "author": "Cassius Dio",
+    "date": "Early third century CE; English translation 1914",
+    "period": "Roman imperial historiography",
+    "document_type": "Ancient historical narrative — published English translation",
+    "passage": "Book XXXVII, particularly §§18–19",
+    "citation": "Cassius Dio, Roman History, Book XXXVII, §§18–19; translated by Earnest Cary, Loeb Classical Library, volume III (1914). Text hosted by LacusCurtius, University of Chicago.",
+    "original_urls": [
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37%2A.html",
+      "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/37*.html"
+    ],
+    "subjects": [
+      "Roman history",
+      "Planetary week",
+      "Day of the Sun",
+      "Judea"
+    ],
+    "rights": "The 1914 Earnest Cary English translation is reported as public domain by the edition host. This repository has not yet verified and deposited the complete Book XXXVII transcription; consult the original edition linked below.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "LacusCurtius identifies the Loeb Classical Library, volume III (1914), English translation of Earnest Cary and cautions that its web transcription of this book has not yet been fully proofread. This catalog record does not represent an independently verified full transcription.",
+    "english_edition": {
+      "title": "Roman History",
+      "series": "Loeb Classical Library",
+      "volume": "III",
+      "translator": "Earnest Cary",
+      "publication_year": 1914,
+      "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37%2A.html",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Book XXXVII, especially §§18–19",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Original page provides the complete English Book XXXVII, including the cited discussion in §§18–19. The archive will display it here only after edition-specific transcription verification; meanwhile use the original edition link."
+    ]
+  },
+  {
     "id": "diodorus-library-5-31-32",
     "title": "Library of History V.31–32",
     "author": "Diodorus Siculus",
@@ -294,6 +332,1427 @@
       "Balsamon (later commentary): consult the linked edition for the separate complete commentary. Full republication is pending transcription; it is not part of the original canon."
     ],
     "transcription_integrity_sha256": "e5aef0c057ee1ed0972a00cd5d4e465a3052e1bfe05447333a6df78401b1c8ad"
+  },
+  {
+    "id": "linked-0d92e9b1e723fb59",
+    "title": "Linked historical text — www.perseus.tufts.edu/hopper/text",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "CHAPTER II Strabo: Sacrificial Killing And Divination Through Human Death",
+    "citation": "Article-linked historical text: Linked historical text — www.perseus.tufts.edu/hopper/text; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D4%3Achapter%3D4%3Asection%3D5"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D4%3Achapter%3D4%3Asection%3D5",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-0e568786c2c60fb4",
+    "title": "Paul IV, bull and English translation",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Ecclesiastical violence and legislation directed against Jews",
+    "citation": "Article-linked historical text: Paul IV, bull and English translation; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-1000-to-modernity/paul-iv"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-1000-to-modernity/paul-iv",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-0f360bc00adc65cc",
+    "title": "Linked historical text — celt.ucc.ie/published/T100054/text017.html",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "CHAPTER X Geoffrey Keating And The Recurring Samhain Tribute",
+    "citation": "Article-linked historical text: Linked historical text — celt.ucc.ie/published/T100054/text017.html; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://celt.ucc.ie/published/T100054/text017.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://celt.ucc.ie/published/T100054/text017.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-221924cc0e1f8954",
+    "title": "Linked historical text — en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Tr",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Trent and the authorization of relics and sacred images, 1563",
+    "citation": "Article-linked historical text: Linked historical text — en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Tr; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-29fe930ed37591b0",
+    "title": "Law's Latin wording and translated text in Schaff's historical compilation",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Roman Sunday legislation and Catholic obligation",
+    "citation": "Article-linked historical text: Law's Latin wording and translated text in Schaff's historical compilation; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.ccel.org/ccel/schaff/hcc3.iii.x.ii.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.ccel.org/ccel/schaff/hcc3.iii.x.ii.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-2a11bb32a0bb0aab",
+    "title": "Linked historical text — scholarly.romanletters.org/letters/pliny_younger/10096/",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Pliny's investigation: the object of worship and the limits of the record",
+    "citation": "Article-linked historical text: Linked historical text — scholarly.romanletters.org/letters/pliny_younger/10096/; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://scholarly.romanletters.org/letters/pliny_younger/10096/"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://scholarly.romanletters.org/letters/pliny_younger/10096/",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-2fbafd901d240c30",
+    "title": "Linked historical text — bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Lutheran: Augsburg Confession, Article XXVIII (1530)",
+    "citation": "Article-linked historical text: Linked historical text — bookofconcord.org/augsburg-confession/of-ecclesiastical-power/; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-371291040bf12b1e",
+    "title": "Linked historical text — www.newadvent.org/fathers/25024.htm",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Eusebius on soldiers and a prescribed first-day prayer",
+    "citation": "Article-linked historical text: Linked historical text — www.newadvent.org/fathers/25024.htm; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/25024.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/25024.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-386bb23d3f16dee1",
+    "title": "Orthodox explanation of the Sunday liturgy",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Trullo, Canon 55, and the Roman Saturday-fast dispute",
+    "citation": "Article-linked historical text: Orthodox explanation of the Sunday liturgy; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-3b85728ac9433b46",
+    "title": "Bede I.30",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Gregory I: Pagan Temples, Festivals, and the Policy of Religious Adaptation",
+    "citation": "Article-linked historical text: Bede I.30; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://sourcebooks.web.fordham.edu/source/bede1.asp"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://sourcebooks.web.fordham.edu/source/bede1.asp",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-3c71dabd1e4384ab",
+    "title": "Deuteronomy 12:31",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "The prohibition against importing foreign rites",
+    "citation": "Article-linked historical text: Deuteronomy 12:31; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.biblegateway.com/passage/?search=Deuteronomy+12%3A30-31&version=KJV"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.biblegateway.com/passage/?search=Deuteronomy+12%3A30-31&version=KJV",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-4ca55930749d81e5",
+    "title": "Letter to Mellitus (historical sourcebook)",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Gregory I: Pagan Temples, Festivals, and the Policy of Religious Adaptation",
+    "citation": "Article-linked historical text: Letter to Mellitus (historical sourcebook); publication and translator metadata require verification.",
+    "original_urls": [
+      "https://sourcebooks.web.fordham.edu/source/601gregory1-lettertomellitus.asp"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://sourcebooks.web.fordham.edu/source/601gregory1-lettertomellitus.asp",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-4fef517a48b19878",
+    "title": "Read the complete Canon 29 in the received English translation.",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Canon 29: a command to labor on the Sabbath",
+    "citation": "Article-linked historical text: Read the complete Canon 29 in the received English translation.; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/3806.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/3806.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-55516e51914a5351",
+    "title": "Linked historical text — www.wts.edu/wcf",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Reformed: Westminster Confession, XXI.7 (1646–1647)",
+    "citation": "Article-linked historical text: Linked historical text — www.wts.edu/wcf; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.wts.edu/wcf"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.wts.edu/wcf",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-5a91b4220a3ed4f3",
+    "title": "Trent, session XXV, primary decree",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Trent and the authorization of relics and sacred images, 1563",
+    "citation": "Article-linked historical text: Trent, session XXV, primary decree; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://sanctumnomen.org/magisterium/councils/trent/trent-session-25?lang=en"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://sanctumnomen.org/magisterium/councils/trent/trent-session-25?lang=en",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-5b20762018b6f688",
+    "title": "full early Christian text",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "The eighth-day doctrine in the Epistle of Barnabas",
+    "citation": "Article-linked historical text: full early Christian text; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/0124.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/0124.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-5e6fd25f61d21d7b",
+    "title": "Strabo, Geography IV.5.4",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Strabo, Diodorus, and reports concerning Ireland",
+    "citation": "Article-linked historical text: Strabo, Geography IV.5.4; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/4E%2A.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/4E%2A.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-62cf309a86b1f81d",
+    "title": "Linked historical text — www.perseus.tufts.edu/hopper/text",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "CHAPTER I The Druids: Religious Authority And The Administration Of Human Sacrifice",
+    "citation": "Article-linked historical text: Linked historical text — www.perseus.tufts.edu/hopper/text; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-631ada6b454f7f58",
+    "title": "2 Kings 23:4–12",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "The prohibition against importing foreign rites",
+    "citation": "Article-linked historical text: 2 Kings 23:4–12; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.biblegateway.com/passage/?search=2+Kings+23%3A4-12&version=KJV"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.biblegateway.com/passage/?search=2+Kings+23%3A4-12&version=KJV",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-662697be906c0820",
+    "title": "Latin edict, Codex Theodosianus 16.1.2",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Imperial coercion, the Trinity, and ecclesiastical jurisdiction",
+    "citation": "Article-linked historical text: Latin edict, Codex Theodosianus 16.1.2; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-6ba64b906bd622ea",
+    "title": "Eusebius, Life of Constantine III.18–20",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Constantine’s Law of 321: The Venerable Day of the Sun",
+    "citation": "Article-linked historical text: Eusebius, Life of Constantine III.18–20; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/25023.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/25023.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-6d443240992ef58e",
+    "title": "Linked historical text — www.attalus.org/translate/pliny_hn36a.html",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Pliny's description of the monument's religious purpose",
+    "citation": "Article-linked historical text: Linked historical text — www.attalus.org/translate/pliny_hn36a.html; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.attalus.org/translate/pliny_hn36a.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.attalus.org/translate/pliny_hn36a.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-6f7c1742125e2a7c",
+    "title": "Orthodox explanation of Saturday and Sunday fasting",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Trullo, Canon 55, and the Roman Saturday-fast dispute",
+    "citation": "Article-linked historical text: Orthodox explanation of Saturday and Sunday fasting; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lenten-fasting"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lenten-fasting",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-750ff0b426c361ec",
+    "title": "primary text, chapters 10–30",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Justin's further argument: redefining the obligation of the Sabbath",
+    "citation": "Article-linked historical text: primary text, chapters 10–30; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/01282.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/01282.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-7f8d1f57a4fc50f3",
+    "title": "Echtra Nerai , translation by Kuno Meyer",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "CHAPTER VII Samhain Eve And The Worship Of Crom Cruach",
+    "citation": "Article-linked historical text: Echtra Nerai , translation by Kuno Meyer; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.arcus-atlantis.org.uk/horizons/irish/echtra-nerai.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.arcus-atlantis.org.uk/horizons/irish/echtra-nerai.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-7ff3e053bbabd65f",
+    "title": "Eusebius's quotation of Dionysius",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Additional second-century testimony and the manuscript witnesses",
+    "citation": "Article-linked historical text: Eusebius's quotation of Dionysius; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/250104.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/250104.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-81d29c2f7b94d571",
+    "title": "Oxford Electronic Text Corpus of Sumerian Literature",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "The divine network surrounding Šamaš, Ištar, and Tammuz",
+    "citation": "Article-linked historical text: Oxford Electronic Text Corpus of Sumerian Literature; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1.1"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1.1",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-83346b754b8639ed",
+    "title": "primary confessional text",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Anglican liturgical calendars and the inherited Sunday",
+    "citation": "Article-linked historical text: primary confessional text; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://thebookofconcord.org/augsburg-confession/article-xxviii/"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://thebookofconcord.org/augsburg-confession/article-xxviii/",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-8423b7a72007005c",
+    "title": "Council in Trullo, Canon 55",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Trullo, Canon 55, and the Roman Saturday-fast dispute",
+    "citation": "Article-linked historical text: Council in Trullo, Canon 55; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/3814.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/3814.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-85b118acd1643698",
+    "title": "Keating, Foras Feasa ar Éirinn",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Geoffrey Keating and a narrative of exploited childhood",
+    "citation": "Article-linked historical text: Keating, Foras Feasa ar Éirinn; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://celt.ucc.ie/document/T100054/"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://celt.ucc.ie/document/T100054/",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-8f6f7f5c0bfae6c8",
+    "title": "Sumerian composition",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "The divine network surrounding Šamaš, Ištar, and Tammuz",
+    "citation": "Article-linked historical text: Sumerian composition; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?charenc=j&text=t.4.08.01"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?charenc=j&text=t.4.08.01",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-91f4510dac90ee89",
+    "title": "Metrical Dindshenchas , “Mag Slecht,” text and translation",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "CHAPTER VI Crom Cruach: Firstborn Children Sacrificed For Agricultural Prosperity",
+    "citation": "Article-linked historical text: Metrical Dindshenchas , “Mag Slecht,” text and translation; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://celt.ucc.ie/published/T106500D/text007.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://celt.ucc.ie/published/T106500D/text007.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-ac804db624ae716f",
+    "title": "Linked historical text — www.newadvent.org/fathers/0304.htm",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Sunday festivity, standing in prayer, and the defense of unwritten customs",
+    "citation": "Article-linked historical text: Linked historical text — www.newadvent.org/fathers/0304.htm; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/0304.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/0304.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-af25f23614c157b5",
+    "title": "Gregory I, Register IX.105",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Relics and the Cult of the Dead: Images, Human Remains, and Blood-Water Commerce",
+    "citation": "Article-linked historical text: Gregory I, Register IX.105; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/360209105.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/360209105.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-b4d670b6a74e19a4",
+    "title": "Origen, On Prayer 32",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Eastward prayer: Roman ceremonial orientation and early Christian explanations",
+    "citation": "Article-linked historical text: Origen, On Prayer 32; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://viapatrum.org/works/origen-on-prayer/32/"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://viapatrum.org/works/origen-on-prayer/32/",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-bac64dc05f61d2ea",
+    "title": "Linked historical text — www.oca.org/orthodoxy/the-orthodox-faith/doctrine-script",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Eastern Orthodox Practice and the Separate Regulation of Saturday",
+    "citation": "Article-linked historical text: Linked historical text — www.oca.org/orthodoxy/the-orthodox-faith/doctrine-script; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/the-liturgy"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/the-liturgy",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-bbbf374fbe6ffff9",
+    "title": "Nicaea II, Canon VII, received text",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "The Second Council of Nicaea and bodily relics, 787 CE",
+    "citation": "Article-linked historical text: Nicaea II, Canon VII, received text; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://adfonteslibrary.org/work-council-nicaea-ii"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://adfonteslibrary.org/work-council-nicaea-ii",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-c0128727ddb1daf4",
+    "title": "full text, chapters 65–67",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Justin Martyr: Sunday gatherings and their stated object of worship",
+    "citation": "Article-linked historical text: full text, chapters 65–67; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/0126.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/0126.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-c15327ce00f3731f",
+    "title": "Annals of the Four Masters , M3656.2",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "CHAPTER VIII The Annals Of The Four Masters: Death On Samhain Night",
+    "citation": "Article-linked historical text: Annals of the Four Masters , M3656.2; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://celt.ucc.ie/published/T100005A.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://celt.ucc.ie/published/T100005A.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-c6a3d03d0ed03c0c",
+    "title": "Lateran IV, Canon 3",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Ecclesiastical violence and legislation directed against Jews",
+    "citation": "Article-linked historical text: Lateran IV, Canon 3; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://sourcebooks.web.fordham.edu/source/lat4-c3.asp"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://sourcebooks.web.fordham.edu/source/lat4-c3.asp",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-ccff0bebb7a75833",
+    "title": "Jeremiah 7:30",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "The prohibition against importing foreign rites",
+    "citation": "Article-linked historical text: Jeremiah 7:30; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.biblegateway.com/passage/?search=Jeremiah+7%3A30&version=KJV"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.biblegateway.com/passage/?search=Jeremiah+7%3A30&version=KJV",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-cedccba0dacb8206",
+    "title": "parallel Greek and English witness",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Ignatius and the social separation from Sabbath observance",
+    "citation": "Article-linked historical text: parallel Greek and English witness; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://greekdoc.github.io/early/i-magnesians.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://greekdoc.github.io/early/i-magnesians.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-d0e4df988f27b3e9",
+    "title": "Lebor Gabála Érenn , §44",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "CHAPTER IX Lebor Gabála Érenn: The Annual Surrender Of Children At Samhain",
+    "citation": "Article-linked historical text: Lebor Gabála Érenn , §44; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://ancienttexts.org/library/celtic/ctexts/lebor3.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://ancienttexts.org/library/celtic/ctexts/lebor3.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-d49789ee9ee14875",
+    "title": "Jerome, Against Jovinianus II.7",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Pliny, Jerome, and the claims of corporeal power",
+    "citation": "Article-linked historical text: Jerome, Against Jovinianus II.7; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.newadvent.org/fathers/30092.htm"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.newadvent.org/fathers/30092.htm",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-da8879e1a0919a5e",
+    "title": "Linked historical text — celt.ucc.ie/published/T100005A/text006.html",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "CHAPTER VIII The Annals Of The Four Masters: Death On Samhain Night",
+    "citation": "Article-linked historical text: Linked historical text — celt.ucc.ie/published/T100005A/text006.html; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://celt.ucc.ie/published/T100005A/text006.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://celt.ucc.ie/published/T100005A/text006.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-e1b7d25674dd69ac",
+    "title": "Codex Justinianus, Book III",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Constantine’s Law of 321: The Venerable Day of the Sun",
+    "citation": "Article-linked historical text: Codex Justinianus, Book III; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://www.thelatinlibrary.com/justinian/codex3.shtml"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://www.thelatinlibrary.com/justinian/codex3.shtml",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-eca670025d0d7825",
+    "title": "Lateran IV, Canon 68",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Ecclesiastical violence and legislation directed against Jews",
+    "citation": "Article-linked historical text: Lateran IV, Canon 68; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://sourcebooks.web.fordham.edu/source/lat4-c68.asp"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://sourcebooks.web.fordham.edu/source/lat4-c68.asp",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-f6ab30790f9a53db",
+    "title": "Historical English translation",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Imperial coercion, the Trinity, and ecclesiastical jurisdiction",
+    "citation": "Article-linked historical text: Historical English translation; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://sourcebooks.web.fordham.edu/source/theodcodeXVI.asp"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://sourcebooks.web.fordham.edu/source/theodcodeXVI.asp",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
+  },
+  {
+    "id": "linked-fe44a74dd00909a7",
+    "title": "Linked historical text — ccel.org/ccel/aquinas/summa.SS_Q122_A4.html",
+    "author": "Attribution requires edition review",
+    "date": "Date requires edition review",
+    "period": "Edition review pending",
+    "document_type": "Linked historical text — bibliographic record",
+    "passage": "Thomas Aquinas and the stated source of observance",
+    "citation": "Article-linked historical text: Linked historical text — ccel.org/ccel/aquinas/summa.SS_Q122_A4.html; publication and translator metadata require verification.",
+    "original_urls": [
+      "https://ccel.org/ccel/aquinas/summa.SS_Q122_A4.html"
+    ],
+    "subjects": [
+      "Linked historical texts",
+      "Research intake"
+    ],
+    "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+    "full_text_status": "pending",
+    "review_status": "linked_edition_unverified",
+    "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+    "english_edition": {
+      "source_url": "https://ccel.org/ccel/aquinas/summa.SS_Q122_A4.html",
+      "text_type": "published_english_translation_pending_verification",
+      "verified_against_source": false
+    },
+    "context_notes": [
+      "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+    ]
   },
   {
     "id": "origen-on-prayer-32",

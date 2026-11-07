@@ -1,0 +1,30 @@
+{
+  "id": "cassius-dio-roman-history-37",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37%2A.html",
+  "resolved_source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37%2A.html",
+  "source_page_title": "Cassius Dio — Book 37",
+  "edition_claim": {
+    "title": "Roman History",
+    "series": "Loeb Classical Library",
+    "volume": "III",
+    "translator": "Earnest Cary",
+    "publication_year": 1914,
+    "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37%2A.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Book XXXVII, especially §§18–19",
+    "verified_against_source": false
+  },
+  "content_type": "text/html",
+  "response_sha256": "711cacbaf717c9a3057afd979ae0cd62f1a4b6b634a3eff380731a2749c9acda",
+  "text_sha256": "e42e42eff63d34bdc06b1d6b236fb081b79bc5cef3622eb0ea8d611e424ce6b6",
+  "bytes_received": 116602,
+  "text_characters": 2580552,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-07T22:04:55.062785+00:00"
+}

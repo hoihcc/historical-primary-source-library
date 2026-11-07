@@ -112,7 +112,7 @@
   {
     "id": "candidate-999bcb560c3845c7",
     "url": "https://adfonteslibrary.org/work-council-nicaea-ii",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Nicaea II, Canon VII, received text",
       "Second Council of Nicaea (787), Canon VII: relics as a condition of church consecration"
@@ -134,7 +134,7 @@
   {
     "id": "candidate-62ff5b28d238c0aa",
     "url": "https://ancienttexts.org/library/celtic/ctexts/lebor3.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Lebor Gabála Érenn , §44"
     ],
@@ -221,7 +221,7 @@
   {
     "id": "candidate-970956c6d5d3c140",
     "url": "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Augsburg Confession, Article XXVIII, on Sunday and church ordinances",
       "Book of Concord",
@@ -307,7 +307,7 @@
   {
     "id": "candidate-2885e4435e0f2c5b",
     "url": "https://ccel.org/ccel/aquinas/summa.SS_Q122_A4.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Source text",
       "Thomas Aquinas, Summa theologiae II–II, q.122, a.4"
@@ -394,7 +394,7 @@
   {
     "id": "candidate-b7ac8512705e2099",
     "url": "https://celt.ucc.ie/document/T100054/",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Keating, Foras Feasa ar Éirinn"
     ],
@@ -415,7 +415,7 @@
   {
     "id": "candidate-932b863857df74ce",
     "url": "https://celt.ucc.ie/published/T100005A.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Annals of the Four Masters , M3656.2"
     ],
@@ -435,7 +435,7 @@
   {
     "id": "candidate-ea6c4c16aef4b981",
     "url": "https://celt.ucc.ie/published/T100005A/text006.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "archival edition"
     ],
@@ -455,7 +455,7 @@
   {
     "id": "candidate-38fbf680792c3c5c",
     "url": "https://celt.ucc.ie/published/T100054/text017.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "archival edition"
     ],
@@ -475,7 +475,7 @@
   {
     "id": "candidate-f7707a22eb1585f2",
     "url": "https://celt.ucc.ie/published/T106500D/text007.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Metrical Dindshenchas , “Mag Slecht,” text and translation",
       "Text and translation"
@@ -795,7 +795,7 @@
   {
     "id": "candidate-8283add28214186b",
     "url": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Codex Theodosianus 16.1.2, Edict of Thessalonica (380), Latin text",
       "Latin edict, Codex Theodosianus 16.1.2"
@@ -839,7 +839,7 @@
   {
     "id": "candidate-87d188de42e78985",
     "url": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Council of Trent, session XXV: relics and images",
       "Source text"
@@ -881,7 +881,7 @@
   {
     "id": "candidate-612ac0cb7e52e0a2",
     "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?charenc=j&text=t.4.08.01",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Oxford Electronic Text Corpus of Sumerian Literature, “A balbale to Inana (Dumuzid-Inana A)”",
       "Sumerian composition"
@@ -903,7 +903,7 @@
   {
     "id": "candidate-280d8f6c9d0aad2e",
     "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1.1",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Oxford Electronic Text Corpus of Sumerian Literature",
       "Oxford Electronic Text Corpus of Sumerian Literature, “Dumuzid and Ĝeštin-ana,” lines 22–32"
@@ -945,7 +945,7 @@
   {
     "id": "candidate-a2915d6655067d5a",
     "url": "https://greekdoc.github.io/early/i-magnesians.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "parallel Greek and English witness"
     ],
@@ -1268,7 +1268,7 @@
   {
     "id": "candidate-263ba3dd0ea4e968",
     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/4E%2A.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Strabo, Geography IV.5.4"
     ],
@@ -1310,7 +1310,7 @@
   {
     "id": "candidate-2251619f4daad895",
     "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/37*.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Cassius Dio, Roman History 37.18–19"
     ],
@@ -1434,7 +1434,7 @@
   {
     "id": "candidate-02fd799ae109d161",
     "url": "https://sanctumnomen.org/magisterium/councils/trent/trent-session-25?lang=en",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Council of Trent, Session XXV (1563), decree on saints, relics, and images",
       "Trent, session XXV, primary decree"
@@ -1456,7 +1456,7 @@
   {
     "id": "candidate-ccc3b6a5281bd1b3",
     "url": "https://scholarly.romanletters.org/letters/pliny_younger/10096/",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "English translation of the primary letter"
     ],
@@ -1536,7 +1536,7 @@
   {
     "id": "candidate-2beb6b6a5563b5c5",
     "url": "https://sourcebooks.web.fordham.edu/source/601gregory1-lettertomellitus.asp",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Gregory I, Letter to Mellitus (601), Register XI.76; Bede, Ecclesiastical History I.30",
       "Letter to Mellitus (historical sourcebook)"
@@ -1558,7 +1558,7 @@
   {
     "id": "candidate-fccb1a75d8cfd390",
     "url": "https://sourcebooks.web.fordham.edu/source/bede1.asp",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Bede I.30"
     ],
@@ -1578,7 +1578,7 @@
   {
     "id": "candidate-85e1ddd80c912e6c",
     "url": "https://sourcebooks.web.fordham.edu/source/lat4-c3.asp",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Fourth Lateran Council (1215), Canon 3, against heretics",
       "Lateran IV, Canon 3"
@@ -1600,7 +1600,7 @@
   {
     "id": "candidate-b6fb0db86d1c4c97",
     "url": "https://sourcebooks.web.fordham.edu/source/lat4-c68.asp",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Fourth Lateran Council (1215), Canon 68, distinctive dress for Jews and Muslims",
       "Lateran IV, Canon 68"
@@ -1622,7 +1622,7 @@
   {
     "id": "candidate-ceb42e537ba5a6e9",
     "url": "https://sourcebooks.web.fordham.edu/source/theodcodeXVI.asp",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Historical English translation"
     ],
@@ -1642,7 +1642,7 @@
   {
     "id": "candidate-7afb5d092f15cce2",
     "url": "https://thebookofconcord.org/augsburg-confession/article-xxviii/",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "primary confessional text"
     ],
@@ -1682,7 +1682,7 @@
   {
     "id": "candidate-c660b78853245345",
     "url": "https://viapatrum.org/works/origen-on-prayer/32/",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Origen, On Prayer 32"
     ],
@@ -1744,7 +1744,7 @@
   {
     "id": "candidate-a89549e657bf4403",
     "url": "https://www.arcus-atlantis.org.uk/horizons/irish/echtra-nerai.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Echtra Nerai , translation by Kuno Meyer",
       "Scholarly or primary source"
@@ -1766,7 +1766,7 @@
   {
     "id": "candidate-ad306c2116531f24",
     "url": "https://www.attalus.org/translate/pliny_hn36a.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Pliny the Elder, Natural History 36.64–65: Egyptian obelisks and solar dedications",
       "primary source"
@@ -1828,7 +1828,7 @@
   {
     "id": "candidate-f2e6decfa12cf912",
     "url": "https://www.biblegateway.com/passage/?search=2+Kings+23%3A4-12&version=KJV",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "2 Kings 23:4–12"
     ],
@@ -1868,7 +1868,7 @@
   {
     "id": "candidate-06245126d820b6d7",
     "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+12%3A30-31&version=KJV",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Deuteronomy 12:31"
     ],
@@ -1888,7 +1888,7 @@
   {
     "id": "candidate-d08f8051512664e5",
     "url": "https://www.biblegateway.com/passage/?search=Jeremiah+7%3A30&version=KJV",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Jeremiah 7:30"
     ],
@@ -2163,7 +2163,7 @@
   {
     "id": "candidate-b8c77c0e75b0b73b",
     "url": "https://www.ccel.org/ccel/schaff/hcc3.iii.x.ii.html",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Law's Latin wording and translated text in Schaff's historical compilation"
     ],
@@ -2183,7 +2183,7 @@
   {
     "id": "candidate-941a91152d4d2e4c",
     "url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-1000-to-modernity/paul-iv",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Paul IV, bull and English translation",
       "Pope Paul IV, Cum nimis absurdum (1555), English text"
@@ -2476,7 +2476,7 @@
   {
     "id": "candidate-3facb13cebe8c488",
     "url": "https://www.newadvent.org/fathers/0124.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "full early Christian text"
     ],
@@ -2496,7 +2496,7 @@
   {
     "id": "candidate-be705c8ab13e5821",
     "url": "https://www.newadvent.org/fathers/0126.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Justin Martyr, First Apology, chapter 67: first-day religious assembly",
       "Justin Martyr, First Apology, chs. 65–67",
@@ -2520,7 +2520,7 @@
   {
     "id": "candidate-4e0edfe6f6522512",
     "url": "https://www.newadvent.org/fathers/01282.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "primary text, chapters 10–30"
     ],
@@ -2540,7 +2540,7 @@
   {
     "id": "candidate-3c46e4cbba8cb7d8",
     "url": "https://www.newadvent.org/fathers/0304.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "full primary text"
     ],
@@ -2560,7 +2560,7 @@
   {
     "id": "candidate-fdd4ec32ef536aba",
     "url": "https://www.newadvent.org/fathers/250104.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Eusebius's quotation of Dionysius"
     ],
@@ -2580,7 +2580,7 @@
   {
     "id": "candidate-0a0e4d2656b548c9",
     "url": "https://www.newadvent.org/fathers/25023.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Eusebius, Life of Constantine III.18–20",
       "Eusebius, Life of Constantine III.18–20: Paschal calendar and separation rhetoric"
@@ -2602,7 +2602,7 @@
   {
     "id": "candidate-b0876c37bd908e2d",
     "url": "https://www.newadvent.org/fathers/25024.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Eusebius, Life of Constantine , book IV, chapters 18–20",
       "Eusebius, Life of Constantine IV.18–20, 23",
@@ -2646,7 +2646,7 @@
   {
     "id": "candidate-add41d0d139ccb7a",
     "url": "https://www.newadvent.org/fathers/30092.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Jerome, Against Jovinianus II.7",
       "Scholarly or primary source"
@@ -2668,7 +2668,7 @@
   {
     "id": "candidate-27542c2f0aacc8f5",
     "url": "https://www.newadvent.org/fathers/360209105.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Gregory I, Letter to Serenus, Register IX.105: the episcopal dispute over religious images",
       "Gregory I, Register IX.105"
@@ -2736,7 +2736,7 @@
   {
     "id": "candidate-88207e38b83bf497",
     "url": "https://www.newadvent.org/fathers/3806.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Consult the numbered conciliar text, Canons 37, 38, 49, and 51.",
       "Read the complete Canon 29 in the received English translation.",
@@ -2761,7 +2761,7 @@
   {
     "id": "candidate-8fd4e993727850de",
     "url": "https://www.newadvent.org/fathers/3814.htm",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Council in Trullo, Canon 55",
       "Council in Trullo, Canon 55, Saturday fasting"
@@ -2783,7 +2783,7 @@
   {
     "id": "candidate-991fff5d93c69c85",
     "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/the-liturgy",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Orthodox Church in America, The Orthodox Faith: The Liturgy",
       "Source text"
@@ -2805,7 +2805,7 @@
   {
     "id": "candidate-4881f818520ba6c2",
     "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lenten-fasting",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Orthodox explanation of Saturday and Sunday fasting"
     ],
@@ -2825,7 +2825,7 @@
   {
     "id": "candidate-fd977bc6b6230f32",
     "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Orthodox explanation of the Sunday liturgy"
     ],
@@ -2845,7 +2845,7 @@
   {
     "id": "candidate-40376df10d2d3a76",
     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D4%3Achapter%3D4%3Asection%3D5",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "archival edition"
     ],
@@ -2865,7 +2865,7 @@
   {
     "id": "candidate-7cf98b182b95177e",
     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "archival edition"
     ],
@@ -2972,7 +2972,7 @@
   {
     "id": "candidate-f332b322e8db8daa",
     "url": "https://www.thelatinlibrary.com/justinian/codex3.shtml",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Codex Justinianus, Book III"
     ],
@@ -3196,7 +3196,7 @@
   {
     "id": "candidate-ec740256bf405273",
     "url": "https://www.wts.edu/wcf",
-    "status": "linked_reference_unverified",
+    "status": "already_curated_url",
     "labels": [
       "Source text",
       "Westminster Confession XXI.7, first-day Christian Sabbath",

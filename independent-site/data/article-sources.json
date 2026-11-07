@@ -167,8 +167,8 @@
     "href": "https://dcc.dickinson.edu/caesar/book-6/chapter-6-16",
     "label": "Caesar, Gallic War VI.16 (Latin text and commentary)",
     "section": "CHAPTER I The Druids: Religious Authority And The Administration Of Human Sacrifice",
-    "source_id": null,
-    "type": "external"
+    "source_id": "caesar-gallic-war-6-16",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -185,8 +185,8 @@
     "href": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16",
     "label": "archival edition",
     "section": "CHAPTER I The Druids: Religious Authority And The Administration Of Human Sacrifice",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-62cf309a86b1f81d",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -212,8 +212,8 @@
     "href": "https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/4d%2A.html",
     "label": "Strabo, Geography IV.4.4–5",
     "section": "CHAPTER II Strabo: Sacrificial Killing And Divination Through Human Death",
-    "source_id": null,
-    "type": "external"
+    "source_id": "strabo-geography-4-4-4-5",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -230,8 +230,8 @@
     "href": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D4%3Achapter%3D4%3Asection%3D5",
     "label": "archival edition",
     "section": "CHAPTER II Strabo: Sacrificial Killing And Divination Through Human Death",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-0d92e9b1e723fb59",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -257,8 +257,8 @@
     "href": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html",
     "label": "Diodorus, Library of History V.31–32",
     "section": "CHAPTER III Diodorus Siculus: Blood Divination And The Killing Of Sacrificial Victims",
-    "source_id": null,
-    "type": "external"
+    "source_id": "diodorus-library-5-31-32",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -284,8 +284,8 @@
     "href": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D30",
     "label": "Pliny, Natural History XXX",
     "section": "CHAPTER IV Pliny The Elder: Human Sacrifice, Magical Religion, And The Consumption Of Human Flesh",
-    "source_id": null,
-    "type": "external"
+    "source_id": "pliny-natural-history-30",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -311,8 +311,8 @@
     "href": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/4E%2A.html",
     "label": "Strabo, Geography IV.5.4",
     "section": "Strabo, Diodorus, and reports concerning Ireland",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-5e6fd25f61d21d7b",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -320,8 +320,8 @@
     "href": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html",
     "label": "Diodorus, Library of History V.31–32",
     "section": "Strabo, Diodorus, and reports concerning Ireland",
-    "source_id": null,
-    "type": "external"
+    "source_id": "diodorus-library-5-31-32",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -329,8 +329,8 @@
     "href": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D30",
     "label": "Pliny, Natural History XXX",
     "section": "Pliny, Jerome, and the claims of corporeal power",
-    "source_id": null,
-    "type": "external"
+    "source_id": "pliny-natural-history-30",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -338,8 +338,8 @@
     "href": "https://www.newadvent.org/fathers/30092.htm",
     "label": "Jerome, Against Jovinianus II.7",
     "section": "Pliny, Jerome, and the claims of corporeal power",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-d49789ee9ee14875",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -347,8 +347,8 @@
     "href": "https://celt.ucc.ie/document/T100054/",
     "label": "Keating, Foras Feasa ar Éirinn",
     "section": "Geoffrey Keating and a narrative of exploited childhood",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-85b118acd1643698",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -365,8 +365,8 @@
     "href": "https://celt.ucc.ie/published/T106500D/text007.html",
     "label": "Metrical Dindshenchas , “Mag Slecht,” text and translation",
     "section": "CHAPTER VI Crom Cruach: Firstborn Children Sacrificed For Agricultural Prosperity",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-91f4510dac90ee89",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -374,8 +374,8 @@
     "href": "https://celt.ucc.ie/published/T106500D/text007.html",
     "label": "Text and translation",
     "section": "CHAPTER VI Crom Cruach: Firstborn Children Sacrificed For Agricultural Prosperity",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-91f4510dac90ee89",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -401,8 +401,8 @@
     "href": "https://celt.ucc.ie/published/T106500D/text007.html",
     "label": "Metrical Dindshenchas , “Mag Slecht,” text and translation",
     "section": "CHAPTER VII Samhain Eve And The Worship Of Crom Cruach",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-91f4510dac90ee89",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -410,8 +410,8 @@
     "href": "https://www.arcus-atlantis.org.uk/horizons/irish/echtra-nerai.html",
     "label": "Echtra Nerai , translation by Kuno Meyer",
     "section": "CHAPTER VII Samhain Eve And The Worship Of Crom Cruach",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-7f8d1f57a4fc50f3",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -437,8 +437,8 @@
     "href": "https://celt.ucc.ie/published/T100005A.html",
     "label": "Annals of the Four Masters , M3656.2",
     "section": "CHAPTER VIII The Annals Of The Four Masters: Death On Samhain Night",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-c15327ce00f3731f",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -446,8 +446,8 @@
     "href": "https://celt.ucc.ie/published/T100005A/text006.html",
     "label": "archival edition",
     "section": "CHAPTER VIII The Annals Of The Four Masters: Death On Samhain Night",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-da8879e1a0919a5e",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -464,8 +464,8 @@
     "href": "https://ancienttexts.org/library/celtic/ctexts/lebor3.html",
     "label": "Lebor Gabála Érenn , §44",
     "section": "CHAPTER IX Lebor Gabála Érenn: The Annual Surrender Of Children At Samhain",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-d0e4df988f27b3e9",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -482,8 +482,8 @@
     "href": "https://celt.ucc.ie/document/T100054/",
     "label": "Keating, Foras Feasa ar Éirinn",
     "section": "CHAPTER X Geoffrey Keating And The Recurring Samhain Tribute",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-85b118acd1643698",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -491,8 +491,8 @@
     "href": "https://celt.ucc.ie/published/T100054/text017.html",
     "label": "archival edition",
     "section": "CHAPTER X Geoffrey Keating And The Recurring Samhain Tribute",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-0f360bc00adc65cc",
+    "type": "archive_source"
   },
   {
     "article_id": "halloween-part-i",
@@ -941,8 +941,8 @@
     "href": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1.1",
     "label": "Oxford Electronic Text Corpus of Sumerian Literature",
     "section": "The divine network surrounding Šamaš, Ištar, and Tammuz",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-81d29c2f7b94d571",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -950,8 +950,8 @@
     "href": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?charenc=j&text=t.4.08.01",
     "label": "Sumerian composition",
     "section": "The divine network surrounding Šamaš, Ištar, and Tammuz",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-8f6f7f5c0bfae6c8",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -995,8 +995,8 @@
     "href": "https://www.attalus.org/translate/pliny_hn36a.html",
     "label": "primary source",
     "section": "Pliny's description of the monument's religious purpose",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-6d443240992ef58e",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1067,8 +1067,8 @@
     "href": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/37%2A.html",
     "label": "primary-text translation",
     "section": "Cassius Dio on the planetary names of the weekdays",
-    "source_id": null,
-    "type": "external"
+    "source_id": "cassius-dio-roman-history-37",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1085,8 +1085,8 @@
     "href": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/37*.html",
     "label": "Cassius Dio, Roman History 37.18–19",
     "section": "The calendar as a religious artifact",
-    "source_id": null,
-    "type": "external"
+    "source_id": "cassius-dio-roman-history-37",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1103,8 +1103,8 @@
     "href": "https://scholarly.romanletters.org/letters/pliny_younger/10096/",
     "label": "English translation of the primary letter",
     "section": "Pliny's investigation: the object of worship and the limits of the record",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-2a11bb32a0bb0aab",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1112,8 +1112,8 @@
     "href": "https://www.newadvent.org/fathers/0124.htm",
     "label": "full early Christian text",
     "section": "The eighth-day doctrine in the Epistle of Barnabas",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-5b20762018b6f688",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1121,8 +1121,8 @@
     "href": "https://greekdoc.github.io/early/i-magnesians.html",
     "label": "parallel Greek and English witness",
     "section": "Ignatius and the social separation from Sabbath observance",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-cedccba0dacb8206",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1139,8 +1139,8 @@
     "href": "https://www.newadvent.org/fathers/0126.htm",
     "label": "full text, chapters 65–67",
     "section": "Justin Martyr: Sunday gatherings and their stated object of worship",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-c0128727ddb1daf4",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1148,8 +1148,8 @@
     "href": "https://www.newadvent.org/fathers/01282.htm",
     "label": "primary text, chapters 10–30",
     "section": "Justin's further argument: redefining the obligation of the Sabbath",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-750ff0b426c361ec",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1166,8 +1166,8 @@
     "href": "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html",
     "label": "primary text",
     "section": "Eastward prayer: Roman ceremonial orientation and early Christian explanations",
-    "source_id": null,
-    "type": "external"
+    "source_id": "tertullian-ad-nationes-1-13",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1193,8 +1193,8 @@
     "href": "https://lexundria.com/vitr/4.5/cf",
     "label": "Vitruvius 4.5.1",
     "section": "Eastward prayer: Roman ceremonial orientation and early Christian explanations",
-    "source_id": null,
-    "type": "external"
+    "source_id": "vitruvius-architecture-4-5-1",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1202,8 +1202,8 @@
     "href": "https://viapatrum.org/works/origen-on-prayer/32/",
     "label": "Origen, On Prayer 32",
     "section": "Eastward prayer: Roman ceremonial orientation and early Christian explanations",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-b4d670b6a74e19a4",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1211,8 +1211,8 @@
     "href": "https://www.newadvent.org/fathers/0304.htm",
     "label": "full primary text",
     "section": "Sunday festivity, standing in prayer, and the defense of unwritten customs",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-ac804db624ae716f",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1274,8 +1274,8 @@
     "href": "https://www.newadvent.org/fathers/250104.htm",
     "label": "Eusebius's quotation of Dionysius",
     "section": "Additional second-century testimony and the manuscript witnesses",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-7ff3e053bbabd65f",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1346,8 +1346,8 @@
     "href": "https://www.newadvent.org/fathers/25023.htm",
     "label": "Eusebius, Life of Constantine III.18–20",
     "section": "Constantine’s Law of 321: The Venerable Day of the Sun",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-6ba64b906bd622ea",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1364,8 +1364,8 @@
     "href": "https://www.thelatinlibrary.com/justinian/codex3.shtml",
     "label": "Codex Justinianus, Book III",
     "section": "Constantine’s Law of 321: The Venerable Day of the Sun",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-e1b7d25674dd69ac",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1382,8 +1382,8 @@
     "href": "https://www.newadvent.org/fathers/25024.htm",
     "label": "Source text",
     "section": "Eusebius on soldiers and a prescribed first-day prayer",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-371291040bf12b1e",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1391,8 +1391,8 @@
     "href": "https://www.newadvent.org/fathers/25024.htm",
     "label": "Eusebius, Life of Constantine , book IV, chapters 18–20",
     "section": "Institutional enforcement beyond ordinary civil rest",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-371291040bf12b1e",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1427,8 +1427,8 @@
     "href": "https://www.newadvent.org/fathers/3806.htm",
     "label": "Read the complete Canon 29 in the received English translation.",
     "section": "Canon 29: a command to labor on the Sabbath",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-4fef517a48b19878",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1445,8 +1445,8 @@
     "href": "https://www.newadvent.org/fathers/3806.htm",
     "label": "Consult the numbered conciliar text, Canons 37, 38, 49, and 51.",
     "section": "Canons 37–38, 49, and 51: Jewish festivals and liturgical boundaries",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-4fef517a48b19878",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1472,8 +1472,8 @@
     "href": "https://www.newadvent.org/fathers/360213001.htm",
     "label": "Gregory I, Register XIII.1, translated text",
     "section": "Gregory I: A Roman Bishop Denounces Sabbath Rest",
-    "source_id": null,
-    "type": "external"
+    "source_id": "gregory-sabbath-letter-13-1",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1481,8 +1481,8 @@
     "href": "https://www.newadvent.org/fathers/360213001.htm",
     "label": "Source text",
     "section": "Gregory I: A Roman Bishop Denounces Sabbath Rest",
-    "source_id": null,
-    "type": "external"
+    "source_id": "gregory-sabbath-letter-13-1",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1490,8 +1490,8 @@
     "href": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIII/Gregory_the_Great/Book_XIII/Letter_1",
     "label": "Printed historical translation",
     "section": "Gregory I: A Roman Bishop Denounces Sabbath Rest",
-    "source_id": null,
-    "type": "external"
+    "source_id": "gregory-sabbath-letter-13-1",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1499,8 +1499,8 @@
     "href": "https://www.newadvent.org/fathers/360213001.htm",
     "label": "Parallel transcription",
     "section": "Gregory I: A Roman Bishop Denounces Sabbath Rest",
-    "source_id": null,
-    "type": "external"
+    "source_id": "gregory-sabbath-letter-13-1",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1526,8 +1526,8 @@
     "href": "https://www.newadvent.org/fathers/360211076.htm",
     "label": "Source text",
     "section": "Gregory I: Pagan Temples, Festivals, and the Policy of Religious Adaptation",
-    "source_id": null,
-    "type": "external"
+    "source_id": "gregory-mellitus-601",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1535,8 +1535,8 @@
     "href": "https://sourcebooks.web.fordham.edu/source/601gregory1-lettertomellitus.asp",
     "label": "Letter to Mellitus (historical sourcebook)",
     "section": "Gregory I: Pagan Temples, Festivals, and the Policy of Religious Adaptation",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-4ca55930749d81e5",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1544,8 +1544,8 @@
     "href": "https://sourcebooks.web.fordham.edu/source/bede1.asp",
     "label": "Bede I.30",
     "section": "Gregory I: Pagan Temples, Festivals, and the Policy of Religious Adaptation",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-3b85728ac9433b46",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1607,8 +1607,8 @@
     "href": "https://ccel.org/ccel/aquinas/summa.SS_Q122_A4.html",
     "label": "Source text",
     "section": "Thomas Aquinas and the stated source of observance",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-fe44a74dd00909a7",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1652,8 +1652,8 @@
     "href": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/the-liturgy",
     "label": "Source text",
     "section": "Eastern Orthodox Practice and the Separate Regulation of Saturday",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-bac64dc05f61d2ea",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1661,8 +1661,8 @@
     "href": "https://www.newadvent.org/fathers/3814.htm",
     "label": "Council in Trullo, Canon 55",
     "section": "Trullo, Canon 55, and the Roman Saturday-fast dispute",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-8423b7a72007005c",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1670,8 +1670,8 @@
     "href": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
     "label": "Orthodox explanation of the Sunday liturgy",
     "section": "Trullo, Canon 55, and the Roman Saturday-fast dispute",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-386bb23d3f16dee1",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1679,8 +1679,8 @@
     "href": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lenten-fasting",
     "label": "Orthodox explanation of Saturday and Sunday fasting",
     "section": "Trullo, Canon 55, and the Roman Saturday-fast dispute",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-6f7c1742125e2a7c",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1697,8 +1697,8 @@
     "href": "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
     "label": "Source text",
     "section": "Lutheran: Augsburg Confession, Article XXVIII (1530)",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-2fbafd901d240c30",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1706,8 +1706,8 @@
     "href": "https://www.wts.edu/wcf",
     "label": "Source text",
     "section": "Reformed: Westminster Confession, XXI.7 (1646–1647)",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-55516e51914a5351",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1715,8 +1715,8 @@
     "href": "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
     "label": "Book of Concord",
     "section": "Anglican liturgical calendars and the inherited Sunday",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-2fbafd901d240c30",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1724,8 +1724,8 @@
     "href": "https://www.wts.edu/wcf",
     "label": "Westminster text",
     "section": "Anglican liturgical calendars and the inherited Sunday",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-55516e51914a5351",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1742,8 +1742,8 @@
     "href": "https://thebookofconcord.org/augsburg-confession/article-xxviii/",
     "label": "primary confessional text",
     "section": "Anglican liturgical calendars and the inherited Sunday",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-83346b754b8639ed",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1868,8 +1868,8 @@
     "href": "https://www.ccel.org/ccel/schaff/hcc3.iii.x.ii.html",
     "label": "Law's Latin wording and translated text in Schaff's historical compilation",
     "section": "Roman Sunday legislation and Catholic obligation",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-29fe930ed37591b0",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1949,8 +1949,8 @@
     "href": "https://www.biblegateway.com/passage/?search=Deuteronomy+12%3A30-31&version=KJV",
     "label": "Deuteronomy 12:31",
     "section": "The prohibition against importing foreign rites",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-3c71dabd1e4384ab",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1958,8 +1958,8 @@
     "href": "https://www.biblegateway.com/passage/?search=Jeremiah+7%3A30&version=KJV",
     "label": "Jeremiah 7:30",
     "section": "The prohibition against importing foreign rites",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-ccff0bebb7a75833",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1967,8 +1967,8 @@
     "href": "https://www.biblegateway.com/passage/?search=2+Kings+23%3A4-12&version=KJV",
     "label": "2 Kings 23:4–12",
     "section": "The prohibition against importing foreign rites",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-631ada6b454f7f58",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -1985,8 +1985,8 @@
     "href": "https://www.newadvent.org/fathers/360209105.htm",
     "label": "Gregory I, Register IX.105",
     "section": "Relics and the Cult of the Dead: Images, Human Remains, and Blood-Water Commerce",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-af25f23614c157b5",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -2003,8 +2003,8 @@
     "href": "https://adfonteslibrary.org/work-council-nicaea-ii",
     "label": "Nicaea II, Canon VII, received text",
     "section": "The Second Council of Nicaea and bodily relics, 787 CE",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-bbbf374fbe6ffff9",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -2021,8 +2021,8 @@
     "href": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images",
     "label": "Source text",
     "section": "Trent and the authorization of relics and sacred images, 1563",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-221924cc0e1f8954",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -2030,8 +2030,8 @@
     "href": "https://sanctumnomen.org/magisterium/councils/trent/trent-session-25?lang=en",
     "label": "Trent, session XXV, primary decree",
     "section": "Trent and the authorization of relics and sacred images, 1563",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-5a91b4220a3ed4f3",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -2165,8 +2165,8 @@
     "href": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm",
     "label": "Latin edict, Codex Theodosianus 16.1.2",
     "section": "Imperial coercion, the Trinity, and ecclesiastical jurisdiction",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-662697be906c0820",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -2174,8 +2174,8 @@
     "href": "https://sourcebooks.web.fordham.edu/source/theodcodeXVI.asp",
     "label": "Historical English translation",
     "section": "Imperial coercion, the Trinity, and ecclesiastical jurisdiction",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-f6ab30790f9a53db",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -2183,8 +2183,8 @@
     "href": "https://sourcebooks.web.fordham.edu/source/lat4-c3.asp",
     "label": "Lateran IV, Canon 3",
     "section": "Ecclesiastical violence and legislation directed against Jews",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-c6a3d03d0ed03c0c",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -2192,8 +2192,8 @@
     "href": "https://sourcebooks.web.fordham.edu/source/lat4-c68.asp",
     "label": "Lateran IV, Canon 68",
     "section": "Ecclesiastical violence and legislation directed against Jews",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-eca670025d0d7825",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",
@@ -2201,8 +2201,8 @@
     "href": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-1000-to-modernity/paul-iv",
     "label": "Paul IV, bull and English translation",
     "section": "Ecclesiastical violence and legislation directed against Jews",
-    "source_id": null,
-    "type": "external"
+    "source_id": "linked-0e568786c2c60fb4",
+    "type": "archive_source"
   },
   {
     "article_id": "sunday-worship-part-iii",

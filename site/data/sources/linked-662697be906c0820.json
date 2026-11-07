@@ -1,0 +1,29 @@
+{
+  "id": "linked-662697be906c0820",
+  "title": "Latin edict, Codex Theodosianus 16.1.2",
+  "author": "Attribution requires edition review",
+  "date": "Date requires edition review",
+  "period": "Edition review pending",
+  "document_type": "Linked historical text — bibliographic record",
+  "passage": "Imperial coercion, the Trinity, and ecclesiastical jurisdiction",
+  "citation": "Article-linked historical text: Latin edict, Codex Theodosianus 16.1.2; publication and translator metadata require verification.",
+  "original_urls": [
+    "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm"
+  ],
+  "subjects": [
+    "Linked historical texts",
+    "Research intake"
+  ],
+  "rights": "Public republication rights not yet assessed. Follow the cited source edition.",
+  "full_text_status": "pending",
+  "review_status": "linked_edition_unverified",
+  "provenance_note": "Automatically inventoried from a user-approved article citation. This record is not a verified complete transcription.",
+  "english_edition": {
+    "source_url": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "context_notes": [
+    "Complete English text is not deposited or independently edition-verified. Read the original cited edition using the link below."
+  ]
+}
