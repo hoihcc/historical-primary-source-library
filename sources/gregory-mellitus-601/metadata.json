@@ -1,0 +1,27 @@
+{
+  "id": "gregory-mellitus-601",
+  "title": "Letter of Gregory I to Mellitus (601 CE)",
+  "author": "Gregory I, Bishop of Rome",
+  "date": "601 CE",
+  "period": "Early medieval Europe",
+  "document_type": "Papal letter (transmitted by Bede)",
+  "passage": "Registrum epistolarum XI.76; Bede, Historia ecclesiastica I.30",
+  "citation": "Gregory I, letter to Mellitus (601), preserved in Bede, Ecclesiastical History of the English People I.30. A. M. Sellar translation, 1907 (public domain in the United States).",
+  "original_urls": [
+    "https://original.sacred-texts.com/chr/bede/hist032.htm",
+    "https://www.ccel.org/ccel/bede/history.all.html"
+  ],
+  "subjects": [
+    "Missionary adaptation",
+    "Pagan temples",
+    "Relics",
+    "Conversion"
+  ],
+  "rights": "1907 Sellar translation generally public domain in the United States; full verified transcription pending ingestion.",
+  "full_text_status": "pending",
+  "review_status": "needs_transcription",
+  "provenance_note": "The original complete letter is accessible from the linked public-domain edition. The complete text has not been reproduced locally in this prototype.",
+  "context_notes": [
+    "Gregory instructs Mellitus to retain suitable temple buildings after removing idols; the letter describes consecrated water, altars, relics, and converted feasting practices."
+  ]
+}

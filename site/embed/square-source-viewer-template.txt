@@ -1,0 +1,11 @@
+<!-- Square Online article: edit the archive address and source identifier below.
+     This snippet is an integration TEMPLATE, not a ready-to-publish address.
+     Include the script exactly ONCE per article embed (at the very end).
+     The link works as a full-page fallback if the popup is blocked. -->
+<a href="https://YOUR-PROJECT.pages.dev/source/origen-on-prayer-32/"
+   data-hsl-source="origen-on-prayer-32"
+   target="_blank" rel="noopener noreferrer">Read complete primary source ↗</a>
+
+<!-- Place once after article content, before the end of your Square Embed Code -->
+<script src="https://YOUR-PROJECT.pages.dev/assets/source-popup.js"
+        data-hsl-base="https://YOUR-PROJECT.pages.dev/"></script>
