@@ -7,7 +7,7 @@
     "period": "Roman Republic",
     "document_type": "Historical narrative",
     "passage": "Commentarii de bello Gallico VI.16",
-    "citation": "Julius Caesar, Commentarii de bello Gallico 6.16, with Latin text at Dickinson College Commentaries. English below is an independent working translation for this archive (2026).",
+    "citation": "Julius Caesar, Commentarii de bello Gallico 6.16, with Latin text at Dickinson College Commentaries.",
     "original_urls": [
       "https://dcc.dickinson.edu/caesar/book-6/chapter-6-16",
       "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16"
@@ -18,19 +18,13 @@
       "Druids",
       "Halloween research"
     ],
-    "rights": "Ancient Latin original public domain. English here is an original editorial working translation.",
-    "full_text_status": "complete",
-    "review_status": "working_translation",
-    "provenance_note": "Caesar’s account is evidence of the claims made by a Roman military author about Gallic religion, not an independently observed description of every community. This entry contains the complete designated chapter VI.16.",
-    "sections": [
-      {
-        "label": "Book VI, Chapter 16 — independent English rendering",
-        "language": "English · working translation (2026)",
-        "paragraphs": [
-          "The whole Gallic people are especially devoted to religious observances. For this reason, those who suffer from serious illness or are involved in battles and dangers either sacrifice human beings in place of victims or vow that they will sacrifice them; they employ the Druids as administrators of such offerings. They believe that the power of the immortal gods cannot be appeased unless a human life is given in return for a human life, and they have established public sacrifices of the same kind.",
-          "Others possess images of immense size, whose limbs, woven together from wicker, they fill with living people. When these are set alight, the people enclosed by the flames perish. They consider the execution of those caught in theft, robbery, or another offense more pleasing to the immortal gods; but when there is no sufficient supply of such people, they resort even to the execution of the innocent."
-        ]
-      }
+    "rights": "Ancient original-language text is public domain. A specific published English edition must be identified and its republication rights verified before depositing a full English transcription.",
+    "full_text_status": "pending",
+    "review_status": "needs_verified_english_edition",
+    "provenance_note": "Full English passage temporarily withdrawn: the previous prototype supplied an independent working translation rather than a verified verbatim transcription of an identified published English edition. The original edition links are retained. This must not be republished as complete until collated and authorized.",
+    "sections": [],
+    "context_notes": [
+      "English full text pending verification against a specific named published translation; no editorial working translation is displayed."
     ]
   },
   {
@@ -68,28 +62,43 @@
     "period": "Late antiquity",
     "document_type": "Conciliar canon",
     "passage": "Canon XVI",
-    "citation": "Canons of the Council of Laodicea, canon 16; Greek textual witness and NPNF2 XIV. English below is an independent working rendering.",
+    "citation": "Council of Laodicea, Canon XVI, in Nicene and Post-Nicene Fathers, Second Series, vol. XIV, The Seven Ecumenical Councils, English edition edited by Henry R. Percival (1900), canon XVI.",
     "original_urls": [
-      "https://ccel.org/ccel/schaff/npnf214/npnf214.viii.vii.iii.xvii.html",
-      "https://el.wikisource.org/wiki/Κανόνες_της_εν_Λαοδικείᾳ_Συνόδου"
+      "https://www.ccel.org/ccel/schaff/npnf214.viii.vii.iii.xvii.html",
+      "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_XVI"
     ],
     "subjects": [
       "Sabbath",
       "Church councils",
       "Scripture readings"
     ],
-    "rights": "Ancient Greek source public domain. English version written independently for this archive (2026).",
+    "rights": "Published English text is from a public-domain historical edition (NPNF, Second Series, vol. XIV, edited by Henry R. Percival, 1900).",
     "full_text_status": "complete",
-    "review_status": "working_translation",
-    "provenance_note": "Full text of the single canon.",
+    "review_status": "verified_english_edition",
+    "provenance_note": "The complete canon is transcribed verbatim from the cited published English edition. The Ancient Epitome, Balsamon, Neander, and Van Espen annotations are separate editorial/historical material and await full transcription; consult the linked edition.",
     "sections": [
       {
-        "label": "Full canon — independent English rendering",
-        "language": "English · working translation (2026)",
+        "label": "Canon XVI.",
+        "language": "English · published historical translation (NPNF2, XIV)",
         "paragraphs": [
-          "On the Sabbath, the Gospels are to be read together with the other Scriptures."
+          "The Gospels are to be read on the Sabbath [i.e. Saturday], with the other Scriptures."
         ]
       }
+    ],
+    "english_edition": {
+      "title": "The Seven Ecumenical Councils",
+      "series": "Nicene and Post-Nicene Fathers, Second Series",
+      "volume": "XIV",
+      "editor": "Henry R. Percival",
+      "publication_year": 1900,
+      "translator": "Published English translation; individual translator not separately identified in the referenced edition",
+      "source_url": "https://www.ccel.org/ccel/schaff/npnf214.viii.vii.iii.xvii.html",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Canon XVI only",
+      "verified_against_source": true
+    },
+    "context_notes": [
+      "The related Ancient Epitome and historical commentary are accessible at the linked original edition; they are not included in this transcription."
     ]
   },
   {
@@ -100,28 +109,51 @@
     "period": "Late antiquity",
     "document_type": "Conciliar canon",
     "passage": "Canon XXIX",
-    "citation": "Canons of the Council of Laodicea, canon 29; Greek textual witness and Henry R. Percival’s historical translation in NPNF2 XIV. English below is an independent working rendering.",
+    "citation": "Council of Laodicea, Canon XXIX, in Nicene and Post-Nicene Fathers, Second Series, vol. XIV, The Seven Ecumenical Councils, English edition edited by Henry R. Percival (1900), canon XXIX.",
     "original_urls": [
-      "https://el.wikisource.org/wiki/Κανόνες_της_εν_Λαοδικείᾳ_Συνόδου",
-      "https://ccel.org/ccel/schaff/npnf214/npnf214.viii.vii.iii.xxxiv.html"
+      "https://www.ccel.org/ccel/schaff/npnf214.viii.vii.iii.xxxiv.html",
+      "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_XXIX",
+      "https://el.wikisource.org/wiki/Κανόνες_της_εν_Λαοδικείᾳ_Συνόδου"
     ],
     "subjects": [
       "Sabbath",
       "Church councils",
       "Sunday legislation"
     ],
-    "rights": "Ancient Greek source public domain. English version written independently for the archive (2026).",
+    "rights": "Published English text is from a public-domain historical edition (NPNF, Second Series, vol. XIV, edited by Henry R. Percival, 1900).",
     "full_text_status": "complete",
-    "review_status": "working_translation",
-    "provenance_note": "Full text of the single canon, not the entire council. The wording of the Greek can be compared using the linked textual witness.",
+    "review_status": "verified_english_edition",
+    "provenance_note": "The complete text of Canon XXIX and its Ancient Epitome is transcribed from the cited published English edition. Balsamon’s later commentary is a distinct historical note, not part of the canon; its full transcription is pending. Original Greek can be consulted separately.",
     "sections": [
       {
-        "label": "Full canon — independent English rendering",
-        "language": "English · working translation (2026)",
+        "label": "Canon XXIX.",
+        "language": "English · published historical translation (NPNF2, XIV)",
         "paragraphs": [
-          "Christians are not to adopt Jewish customs by ceasing from labor on the Sabbath; rather, they are to work on that day. They are to give preference to the Lord’s Day and, if they can, cease from work then as Christians. If anyone is found following the Jewish practice, let such persons be under anathema before Christ."
+          "Christians must not judaize by resting on the Sabbath, but must work on that day, rather honouring the Lord’s Day; and, if they can, resting then as Christians.  But if any shall be found to be judaizers, let them be anathema from Christ."
+        ]
+      },
+      {
+        "label": "Notes. Ancient Epitome of Canon XXIX.",
+        "language": "English · historical epitome in same published edition",
+        "paragraphs": [
+          "A Christian shall not stop work on the Sabbath, but on the Lord’s Day."
         ]
       }
+    ],
+    "english_edition": {
+      "title": "The Seven Ecumenical Councils",
+      "series": "Nicene and Post-Nicene Fathers, Second Series",
+      "volume": "XIV",
+      "editor": "Henry R. Percival",
+      "publication_year": 1900,
+      "translator": "Published English translation; individual translator not separately identified in the referenced edition",
+      "source_url": "https://www.ccel.org/ccel/schaff/npnf214.viii.vii.iii.xxxiv.html",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Canon XXIX and Ancient Epitome",
+      "verified_against_source": true
+    },
+    "context_notes": [
+      "Balsamon (later commentary): consult the linked edition for the separate complete commentary. Full republication is pending transcription; it is not part of the original canon."
     ]
   },
   {
@@ -132,7 +164,7 @@
     "period": "Early Christian period",
     "document_type": "Patristic treatise",
     "passage": "De oratione §32 (eastward prayer; numbering varies by edition)",
-    "citation": "Origen, De oratione §32; consult Greek text and manuscript/edition details in the linked primary-source record. English: independent working translation for this archive (2026).",
+    "citation": "Origen, De oratione §32; consult Greek text and manuscript/edition details in the linked primary-source record.",
     "original_urls": [
       "https://catholiclibrary.org/library/view?chunk.id=00000097&docId=%2FFathers-Synchronized-EN%2FOrigenes__De_oratione.en.html",
       "https://earlychurchtexts.com/public/origen_on_prayer.htm",
@@ -143,20 +175,13 @@
       "Early Christianity",
       "Solar symbolism"
     ],
-    "rights": "Ancient Greek text is public domain. English here is an original editorial working translation; not a certified critical translation.",
-    "full_text_status": "complete",
-    "review_status": "working_translation",
-    "provenance_note": "The complete passage identified as §32 (on orientation of prayer) is supplied in an independent English working translation. Later editorial revisions should compare the Greek critically; do not silently substitute modern copyrighted translations. Some editions divide or number the surrounding discussion differently.",
-    "sections": [
-      {
-        "label": "Full designated passage — editorial working translation",
-        "language": "English · working translation (2026)",
-        "paragraphs": [
-          "Something further must be said concerning the direction toward which one should look while praying. There are four directions—north, south, west, and east. Who would not immediately acknowledge that the east visibly signifies the propriety of praying in that direction, with the soul turning in symbol toward the rising of the true light?",
-          "If someone wishes instead to direct petitions toward an open doorway of the house, wherever its doors happen to face, arguing that the sight of the sky invites prayer more than the sight of a wall when the eastern side of the building has no opening, one must answer that human buildings face this or that direction by arrangement, whereas the east is preferred by nature. What belongs to nature is to be placed before what is determined merely by arrangement.",
-          "And if someone intends to pray in an open field, why should that person, on the same reasoning, face the east rather than the west? If there is good reason to prefer the east there, why should the same preference not apply everywhere? So much for this subject."
-        ]
-      }
+    "rights": "Ancient original-language text is public domain. A specific published English edition must be identified and its republication rights verified before depositing a full English transcription.",
+    "full_text_status": "pending",
+    "review_status": "needs_verified_english_edition",
+    "provenance_note": "Full English passage temporarily withdrawn: the previous prototype supplied an independent working translation rather than a verified verbatim transcription of an identified published English edition. The original edition links are retained. This must not be republished as complete until collated and authorized.",
+    "sections": [],
+    "context_notes": [
+      "English full text pending verification against a specific named published translation; no editorial working translation is displayed."
     ]
   }
 ]

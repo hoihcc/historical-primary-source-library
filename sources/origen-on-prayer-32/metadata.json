@@ -6,7 +6,7 @@
   "period": "Early Christian period",
   "document_type": "Patristic treatise",
   "passage": "De oratione §32 (eastward prayer; numbering varies by edition)",
-  "citation": "Origen, De oratione §32; consult Greek text and manuscript/edition details in the linked primary-source record. English: independent working translation for this archive (2026).",
+  "citation": "Origen, De oratione §32; consult Greek text and manuscript/edition details in the linked primary-source record.",
   "original_urls": [
     "https://catholiclibrary.org/library/view?chunk.id=00000097&docId=%2FFathers-Synchronized-EN%2FOrigenes__De_oratione.en.html",
     "https://earlychurchtexts.com/public/origen_on_prayer.htm",
@@ -17,19 +17,12 @@
     "Early Christianity",
     "Solar symbolism"
   ],
-  "rights": "Ancient Greek text is public domain. English here is an original editorial working translation; not a certified critical translation.",
-  "full_text_status": "complete",
-  "review_status": "working_translation",
-  "provenance_note": "The complete passage identified as §32 (on orientation of prayer) is supplied in an independent English working translation. Later editorial revisions should compare the Greek critically; do not silently substitute modern copyrighted translations. Some editions divide or number the surrounding discussion differently.",
-  "sections": [
-    {
-      "label": "Full designated passage — editorial working translation",
-      "language": "English · working translation (2026)",
-      "paragraphs": [
-        "Something further must be said concerning the direction toward which one should look while praying. There are four directions—north, south, west, and east. Who would not immediately acknowledge that the east visibly signifies the propriety of praying in that direction, with the soul turning in symbol toward the rising of the true light?",
-        "If someone wishes instead to direct petitions toward an open doorway of the house, wherever its doors happen to face, arguing that the sight of the sky invites prayer more than the sight of a wall when the eastern side of the building has no opening, one must answer that human buildings face this or that direction by arrangement, whereas the east is preferred by nature. What belongs to nature is to be placed before what is determined merely by arrangement.",
-        "And if someone intends to pray in an open field, why should that person, on the same reasoning, face the east rather than the west? If there is good reason to prefer the east there, why should the same preference not apply everywhere? So much for this subject."
-      ]
-    }
+  "rights": "Ancient original-language text is public domain. A specific published English edition must be identified and its republication rights verified before depositing a full English transcription.",
+  "full_text_status": "pending",
+  "review_status": "needs_verified_english_edition",
+  "provenance_note": "Full English passage temporarily withdrawn: the previous prototype supplied an independent working translation rather than a verified verbatim transcription of an identified published English edition. The original edition links are retained. This must not be republished as complete until collated and authorized.",
+  "sections": [],
+  "context_notes": [
+    "English full text pending verification against a specific named published translation; no editorial working translation is displayed."
   ]
 }

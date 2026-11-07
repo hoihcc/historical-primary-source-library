@@ -6,7 +6,7 @@
   "period": "Roman Republic",
   "document_type": "Historical narrative",
   "passage": "Commentarii de bello Gallico VI.16",
-  "citation": "Julius Caesar, Commentarii de bello Gallico 6.16, with Latin text at Dickinson College Commentaries. English below is an independent working translation for this archive (2026).",
+  "citation": "Julius Caesar, Commentarii de bello Gallico 6.16, with Latin text at Dickinson College Commentaries.",
   "original_urls": [
     "https://dcc.dickinson.edu/caesar/book-6/chapter-6-16",
     "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16"
@@ -17,18 +17,12 @@
     "Druids",
     "Halloween research"
   ],
-  "rights": "Ancient Latin original public domain. English here is an original editorial working translation.",
-  "full_text_status": "complete",
-  "review_status": "working_translation",
-  "provenance_note": "Caesar’s account is evidence of the claims made by a Roman military author about Gallic religion, not an independently observed description of every community. This entry contains the complete designated chapter VI.16.",
-  "sections": [
-    {
-      "label": "Book VI, Chapter 16 — independent English rendering",
-      "language": "English · working translation (2026)",
-      "paragraphs": [
-        "The whole Gallic people are especially devoted to religious observances. For this reason, those who suffer from serious illness or are involved in battles and dangers either sacrifice human beings in place of victims or vow that they will sacrifice them; they employ the Druids as administrators of such offerings. They believe that the power of the immortal gods cannot be appeased unless a human life is given in return for a human life, and they have established public sacrifices of the same kind.",
-        "Others possess images of immense size, whose limbs, woven together from wicker, they fill with living people. When these are set alight, the people enclosed by the flames perish. They consider the execution of those caught in theft, robbery, or another offense more pleasing to the immortal gods; but when there is no sufficient supply of such people, they resort even to the execution of the innocent."
-      ]
-    }
+  "rights": "Ancient original-language text is public domain. A specific published English edition must be identified and its republication rights verified before depositing a full English transcription.",
+  "full_text_status": "pending",
+  "review_status": "needs_verified_english_edition",
+  "provenance_note": "Full English passage temporarily withdrawn: the previous prototype supplied an independent working translation rather than a verified verbatim transcription of an identified published English edition. The original edition links are retained. This must not be republished as complete until collated and authorized.",
+  "sections": [],
+  "context_notes": [
+    "English full text pending verification against a specific named published translation; no editorial working translation is displayed."
   ]
 }

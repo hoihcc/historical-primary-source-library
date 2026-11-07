@@ -6,27 +6,42 @@
   "period": "Late antiquity",
   "document_type": "Conciliar canon",
   "passage": "Canon XVI",
-  "citation": "Canons of the Council of Laodicea, canon 16; Greek textual witness and NPNF2 XIV. English below is an independent working rendering.",
+  "citation": "Council of Laodicea, Canon XVI, in Nicene and Post-Nicene Fathers, Second Series, vol. XIV, The Seven Ecumenical Councils, English edition edited by Henry R. Percival (1900), canon XVI.",
   "original_urls": [
-    "https://ccel.org/ccel/schaff/npnf214/npnf214.viii.vii.iii.xvii.html",
-    "https://el.wikisource.org/wiki/Κανόνες_της_εν_Λαοδικείᾳ_Συνόδου"
+    "https://www.ccel.org/ccel/schaff/npnf214.viii.vii.iii.xvii.html",
+    "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_XVI"
   ],
   "subjects": [
     "Sabbath",
     "Church councils",
     "Scripture readings"
   ],
-  "rights": "Ancient Greek source public domain. English version written independently for this archive (2026).",
+  "rights": "Published English text is from a public-domain historical edition (NPNF, Second Series, vol. XIV, edited by Henry R. Percival, 1900).",
   "full_text_status": "complete",
-  "review_status": "working_translation",
-  "provenance_note": "Full text of the single canon.",
+  "review_status": "verified_english_edition",
+  "provenance_note": "The complete canon is transcribed verbatim from the cited published English edition. The Ancient Epitome, Balsamon, Neander, and Van Espen annotations are separate editorial/historical material and await full transcription; consult the linked edition.",
   "sections": [
     {
-      "label": "Full canon — independent English rendering",
-      "language": "English · working translation (2026)",
+      "label": "Canon XVI.",
+      "language": "English · published historical translation (NPNF2, XIV)",
       "paragraphs": [
-        "On the Sabbath, the Gospels are to be read together with the other Scriptures."
+        "The Gospels are to be read on the Sabbath [i.e. Saturday], with the other Scriptures."
       ]
     }
+  ],
+  "english_edition": {
+    "title": "The Seven Ecumenical Councils",
+    "series": "Nicene and Post-Nicene Fathers, Second Series",
+    "volume": "XIV",
+    "editor": "Henry R. Percival",
+    "publication_year": 1900,
+    "translator": "Published English translation; individual translator not separately identified in the referenced edition",
+    "source_url": "https://www.ccel.org/ccel/schaff/npnf214.viii.vii.iii.xvii.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Canon XVI only",
+    "verified_against_source": true
+  },
+  "context_notes": [
+    "The related Ancient Epitome and historical commentary are accessible at the linked original edition; they are not included in this transcription."
   ]
 }

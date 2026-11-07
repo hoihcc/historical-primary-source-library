@@ -4,7 +4,7 @@ A portable, static primary-source reference library for historical and theologic
 
 ## Publication status — important
 
-**Prototype, not a completed scholarly transcription corpus.** The five curated source records have linked editions and provenance notes. Four contain **provisional independent English working renderings** of explicitly designated passages, not fully collated critical translations; they need source-by-source review against original texts before being presented as authoritative. Gregory I's letter is cataloged but **full text pending**. Do not represent any record labeled `complete` as a complete book unless its title and passage are specifically restricted to that section or canon. The `research/imports/` folder is the user's previous article drafts, included for historical audit and deduplication; it is not intended to be the published library.
+**Prototype, not a completed scholarly transcription corpus.** The five curated source records have linked editions and provenance notes. Two contain **verbatim English texts from an identified public-domain historical English edition** (Laodicea canons XVI and XXIX, with the extent and status of accompanying notes stated precisely). The provisional working renderings of Origen and Caesar have been removed from public reading pages and marked **English full text pending verification**. Gregory I's letter remains **full text pending**. Do not represent any record labeled `complete` as a complete book unless its title and passage are specifically restricted to that section or canon. The `research/imports/` folder is the user's previous article drafts, included for historical audit and deduplication; it is not intended to be the published library.
 
 The external-reference ledger currently includes links from three manuscript versions of *Sunday Worship* and *Halloween*. These are **link candidates**, not all verified historical primary sources; they include scholarship and unrelated links. The archive does not claim to have recovered all prior article iterations.
 
@@ -68,3 +68,11 @@ The script loads JSON dynamically. Its source viewer's embedded operation, secur
 - `research/`: original imported articles and audit CSV.
 
 No copyrighted modern work should be inserted in full without reproduction permission. Keep the GitHub repository private while determining rights and final editorial review. Copy the repository and static `site/` directory to any static file host if Cloudflare is replaced.
+
+## English-edition fidelity (mandatory)
+
+Readers receive full historical primary-source passages in English, reproduced word-for-word from identified editions. Never publish an independent, reconstructed, or AI-generated "working translation" in the public full-text reader. An ancient Greek/Latin source being public domain does not make a modern English translation free to reproduce. The original-language text may be a supplementary witness, not a substitute for verified published English.
+
+`python3 scripts/build_library.py` rejects any record marked complete unless its `review_status` is `verified_english_edition`, its English edition metadata establishes a named published edition, and its `verified_against_source` flag is true. The JSON in `sources/*/metadata.json` is canonical; `site/` is generated output. Update both by running the build, commit both, and redeploy to Cloudflare.
+
+The Canon XXIX record reproduces the canon and Ancient Epitome as distinct historical text layers. Balsamon's commentary is separately linked for the moment rather than silently omitted or attributed to the canon. The Canon XVI record currently reproduces the verified canon alone; full notes remain linked pending separate transcription.

@@ -84,11 +84,13 @@
     if (full) {
       for (const sec of (doc.sections || [])) {
         if (sec.label) node.append(el('h3','hsl-source-section',sec.label));
+        if (sec.language) node.append(el('p','hsl-source-label',sec.language));
         for (const para of (sec.paragraphs || [])) node.append(el('p','hsl-source-para',para));
       }
     } else {
       node.append(el('p','hsl-source-para','The full text has not yet been deposited in this archive. Use the original edition link below for the complete document.'));
     }
+    for (const note of (doc.context_notes || [])) node.append(el('p','hsl-source-note',note));
     node.append(el('p','hsl-source-note',`Edition and rights: ${doc.rights || 'See source record.'}`));
     const acts=el('div','hsl-source-actions');
     appendLink(acts,'View in Historical Library ↗',new URL(`source/${id}/`,base).href);

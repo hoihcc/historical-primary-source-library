@@ -6,27 +6,50 @@
   "period": "Late antiquity",
   "document_type": "Conciliar canon",
   "passage": "Canon XXIX",
-  "citation": "Canons of the Council of Laodicea, canon 29; Greek textual witness and Henry R. Percival’s historical translation in NPNF2 XIV. English below is an independent working rendering.",
+  "citation": "Council of Laodicea, Canon XXIX, in Nicene and Post-Nicene Fathers, Second Series, vol. XIV, The Seven Ecumenical Councils, English edition edited by Henry R. Percival (1900), canon XXIX.",
   "original_urls": [
-    "https://el.wikisource.org/wiki/Κανόνες_της_εν_Λαοδικείᾳ_Συνόδου",
-    "https://ccel.org/ccel/schaff/npnf214/npnf214.viii.vii.iii.xxxiv.html"
+    "https://www.ccel.org/ccel/schaff/npnf214.viii.vii.iii.xxxiv.html",
+    "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_XXIX",
+    "https://el.wikisource.org/wiki/Κανόνες_της_εν_Λαοδικείᾳ_Συνόδου"
   ],
   "subjects": [
     "Sabbath",
     "Church councils",
     "Sunday legislation"
   ],
-  "rights": "Ancient Greek source public domain. English version written independently for the archive (2026).",
+  "rights": "Published English text is from a public-domain historical edition (NPNF, Second Series, vol. XIV, edited by Henry R. Percival, 1900).",
   "full_text_status": "complete",
-  "review_status": "working_translation",
-  "provenance_note": "Full text of the single canon, not the entire council. The wording of the Greek can be compared using the linked textual witness.",
+  "review_status": "verified_english_edition",
+  "provenance_note": "The complete text of Canon XXIX and its Ancient Epitome is transcribed from the cited published English edition. Balsamon’s later commentary is a distinct historical note, not part of the canon; its full transcription is pending. Original Greek can be consulted separately.",
   "sections": [
     {
-      "label": "Full canon — independent English rendering",
-      "language": "English · working translation (2026)",
+      "label": "Canon XXIX.",
+      "language": "English · published historical translation (NPNF2, XIV)",
       "paragraphs": [
-        "Christians are not to adopt Jewish customs by ceasing from labor on the Sabbath; rather, they are to work on that day. They are to give preference to the Lord’s Day and, if they can, cease from work then as Christians. If anyone is found following the Jewish practice, let such persons be under anathema before Christ."
+        "Christians must not judaize by resting on the Sabbath, but must work on that day, rather honouring the Lord’s Day; and, if they can, resting then as Christians.  But if any shall be found to be judaizers, let them be anathema from Christ."
+      ]
+    },
+    {
+      "label": "Notes. Ancient Epitome of Canon XXIX.",
+      "language": "English · historical epitome in same published edition",
+      "paragraphs": [
+        "A Christian shall not stop work on the Sabbath, but on the Lord’s Day."
       ]
     }
+  ],
+  "english_edition": {
+    "title": "The Seven Ecumenical Councils",
+    "series": "Nicene and Post-Nicene Fathers, Second Series",
+    "volume": "XIV",
+    "editor": "Henry R. Percival",
+    "publication_year": 1900,
+    "translator": "Published English translation; individual translator not separately identified in the referenced edition",
+    "source_url": "https://www.ccel.org/ccel/schaff/npnf214.viii.vii.iii.xxxiv.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Canon XXIX and Ancient Epitome",
+    "verified_against_source": true
+  },
+  "context_notes": [
+    "Balsamon (later commentary): consult the linked edition for the separate complete commentary. Full republication is pending transcription; it is not part of the original canon."
   ]
 }
