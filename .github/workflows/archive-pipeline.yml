@@ -1,3 +1,4 @@
+
 name: Validate and preserve research archive
 
 on:
@@ -60,7 +61,7 @@ jobs:
         run: |
           git config user.name "HOIHCC Archive Automation"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- articles/records articles/private-review data site independent-site research
+          git add -A -- articles/records articles/private-review article-integrations sources data site independent-site research
           if ! git diff --cached --quiet; then
             git commit -m "Archive: preserve approved finals and source indexes"
             git push origin HEAD:main
