@@ -1,0 +1,27 @@
+{
+  "source": "Halloween_Part_I_Navigation_Complete_2026.html",
+  "changes": [
+    [
+      "caesar-gallic-war-6-16",
+      "inserted",
+      "In VI.16 he identifies Druids"
+    ],
+    [
+      "strabo-geography-4-4-4-5",
+      "inserted",
+      "<em>Geography</em> IV.4.4\u20135"
+    ],
+    [
+      "diodorus-library-5-31-32",
+      "inserted",
+      "<em>Bibliotheca Historica</em> V.31"
+    ],
+    [
+      "pliny-natural-history-30",
+      "inserted",
+      "<em>Naturalis Historia</em>"
+    ]
+  ],
+  "original_byte_for_byte_preserved": true,
+  "note": "Square existing story replace its Embed Code with the complete corresponding .txt only after source archive has deployed."
+}

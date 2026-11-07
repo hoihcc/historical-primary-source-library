@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Reject incomplete/verbalized translations at canonical and generated site layers."""
 import json
+import hashlib
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 canonical=[]
@@ -17,6 +18,11 @@ for p in sorted((ROOT/'sources').glob('*/metadata.json')):
   assert e.get('title') and e.get('source_url') and e.get('transcribed_unit'),d['id']
   assert all(x.get('language','').lower().startswith('english') for x in d.get('sections',[])),d['id']
   assert sum(map(lambda x:len(x.get('paragraphs',[])),d.get('sections',[])))>0,d['id']
+  # Detect silent changes *after* the edition record was prepared. This is
+  # an integrity hash, not independent proof the initial transcript is exact.
+  serialized=json.dumps(d.get('sections',[]),ensure_ascii=False,sort_keys=True,separators=(',',':'))
+  digest=hashlib.sha256(serialized.encode('utf8')).hexdigest()
+  assert d.get('transcription_integrity_sha256')==digest,f'Transcription changed: {d["id"]}'
  else:
   assert not d.get('sections'),f'Unverified English text exposed in JSON: {d["id"]}'
  canonical.append(d)

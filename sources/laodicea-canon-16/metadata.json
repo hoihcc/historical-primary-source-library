@@ -43,5 +43,6 @@
   },
   "context_notes": [
     "The related Ancient Epitome and historical commentary are accessible at the linked original edition; they are not included in this transcription."
-  ]
+  ],
+  "transcription_integrity_sha256": "195c4d35736a0da2fbcb779bcede365b9d1a9d57139c964422643cc33a2ef214"
 }

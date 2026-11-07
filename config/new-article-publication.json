@@ -1,0 +1,8 @@
+{
+  "id": "your-new-article-slug",
+  "preferred_title": "Exact article title",
+  "square_url": null,
+  "publication_status": "archive_only",
+  "current_revision": null,
+  "publication_notes": "The GitHub archive is independent of Square. Add the approved HTML and matching _Square_Embed.txt under articles/inbox/<slug>/ to preserve new research; the automation catalogs all citations without a numerical limit."
+}

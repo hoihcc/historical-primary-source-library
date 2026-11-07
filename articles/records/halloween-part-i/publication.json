@@ -1,0 +1,26 @@
+{
+  "id": "halloween-part-i",
+  "square_url": null,
+  "current_revision": "Halloween_Part_I_With_Historical_Source_Viewer.html",
+  "preferred_title": null,
+  "publication_status": "archive_only",
+  "updated_by": "manual_publication_registration",
+  "archive_policy": "approved_finals_only",
+  "approved_editions": [
+    {
+      "filename": "Halloween_Part_I_With_Historical_Source_Viewer.html",
+      "classification": "technical_improvement",
+      "approved": true,
+      "based_on": "Halloween_Part_I_Navigation_Complete_2026.html"
+    }
+  ],
+  "active_public_edition_only": true,
+  "prior_editions_private_review": [
+    {
+      "filename": "Halloween_Part_I_Navigation_Complete_2026.html",
+      "sha256": "ff5a90fd44d5f84651dcaf7512015d8ecc37e073d21a2b9bf93cd97866adc753"
+    }
+  ],
+  "private_review_archive": "articles/private-review/halloween-part-i/approved-prior-editions.zip",
+  "editorial_text_sha256": "0b71362cf860e997732cf926f1b14e70bcfc9f472b8dfdaa0685f6cb6c197a74"
+}

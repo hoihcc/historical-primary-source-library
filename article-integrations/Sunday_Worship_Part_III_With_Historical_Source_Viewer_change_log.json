@@ -1,0 +1,37 @@
+{
+  "source": "Sunday_Worship_Part_III_Affirmative_Editorial_Revision.html",
+  "changes": [
+    [
+      "origen-on-prayer-32",
+      "inserted",
+      "Origen, <em>On Prayer</em> 32,"
+    ],
+    [
+      "laodicea-canon-29",
+      "inserted",
+      "Canon 29 supplies a direct ecclesiastical command"
+    ],
+    [
+      "laodicea-canon-16",
+      "inserted",
+      "Canon 16"
+    ],
+    [
+      "gregory-mellitus-601",
+      "inserted",
+      "His letter to Mellitus in 601 CE"
+    ],
+    [
+      "tertullian-ad-nationes-1-13",
+      "inserted",
+      "<em>Ad Nationes</em> 1.13;"
+    ],
+    [
+      "vitruvius-architecture-4-5-1",
+      "inserted",
+      "Vitruvius, <em>On Architecture</em> 4.5.1,"
+    ]
+  ],
+  "original_byte_for_byte_preserved": true,
+  "note": "Square existing story replace its Embed Code with the complete corresponding .txt only after source archive has deployed."
+}

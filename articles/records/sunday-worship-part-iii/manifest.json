@@ -1,0 +1,21 @@
+{
+  "id": "sunday-worship-part-iii",
+  "title": "SUNDAY WORSHIP",
+  "square_url": null,
+  "publication_status": "archive_only",
+  "current_revision": "Sunday_Worship_Part_III_With_Historical_Source_Viewer.html",
+  "sha256": "7b21c878b62e543924c7a95976c2e223d42f276bc44df83bc84dd06508860c6e",
+  "revisions": [
+    {
+      "filename": "Sunday_Worship_Part_III_With_Historical_Source_Viewer.html",
+      "sha256": "7b21c878b62e543924c7a95976c2e223d42f276bc44df83bc84dd06508860c6e",
+      "bytes": 526832,
+      "is_current": true,
+      "classification": "technical_improvement",
+      "heading_count": 25,
+      "image_count": 7
+    }
+  ],
+  "source_reference_count": 254,
+  "archive_policy": "approved_finals_only"
+}

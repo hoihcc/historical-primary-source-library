@@ -1,0 +1,26 @@
+{
+  "id": "sunday-worship-part-iii",
+  "square_url": null,
+  "current_revision": "Sunday_Worship_Part_III_With_Historical_Source_Viewer.html",
+  "preferred_title": null,
+  "publication_status": "archive_only",
+  "updated_by": "manual_publication_registration",
+  "archive_policy": "approved_finals_only",
+  "approved_editions": [
+    {
+      "filename": "Sunday_Worship_Part_III_With_Historical_Source_Viewer.html",
+      "classification": "technical_improvement",
+      "approved": true,
+      "based_on": "Sunday_Worship_Part_III_Affirmative_Editorial_Revision.html"
+    }
+  ],
+  "active_public_edition_only": true,
+  "prior_editions_private_review": [
+    {
+      "filename": "Sunday_Worship_Part_III_Affirmative_Editorial_Revision.html",
+      "sha256": "0a215ddf8495f811c14929f2e296a79b80740eaa1edb1a90e035fc24f5f39d6c"
+    }
+  ],
+  "private_review_archive": "articles/private-review/sunday-worship-part-iii/approved-prior-editions.zip",
+  "editorial_text_sha256": "c061bb03dec96ac4501b7e2e26504dff667626ac4e562d8ce668d8ce213a318c"
+}

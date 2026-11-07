@@ -2,27 +2,48 @@
   "id": "origen-on-prayer-32",
   "title": "On Prayer, §32: The Direction of Prayer",
   "author": "Origen of Alexandria",
-  "date": "Early third century CE",
+  "date": "Third century CE",
   "period": "Early Christian period",
   "document_type": "Patristic treatise",
-  "passage": "De oratione §32 (eastward prayer; numbering varies by edition)",
-  "citation": "Origen, De oratione §32; consult Greek text and manuscript/edition details in the linked primary-source record.",
+  "passage": "De oratione §32",
+  "citation": "Origen, De oratione §32, English translation by William A. Curtis, circulated online from 2001 (also published as Sacred Invocation: Origen on Prayer, 2014).",
   "original_urls": [
-    "https://catholiclibrary.org/library/view?chunk.id=00000097&docId=%2FFathers-Synchronized-EN%2FOrigenes__De_oratione.en.html",
-    "https://earlychurchtexts.com/public/origen_on_prayer.htm",
-    "https://viapatrum.org/works/origen-on-prayer/32/"
+    "https://ccel.org/ccel/pearse/morefathers/files/origen_on_prayer_02_text.htm",
+    "https://www.ldysinger.com/@texts/0250_origen/prayer/01_prayer_28-34.htm",
+    "https://earlychurchtexts.com/public/origen_on_prayer.htm"
   ],
   "subjects": [
     "Prayer direction",
     "Early Christianity",
     "Solar symbolism"
   ],
-  "rights": "Ancient original-language text is public domain. A specific published English edition must be identified and its republication rights verified before depositing a full English transcription.",
-  "full_text_status": "pending",
-  "review_status": "needs_verified_english_edition",
-  "provenance_note": "Full English passage temporarily withdrawn: the previous prototype supplied an independent working translation rather than a verified verbatim transcription of an identified published English edition. The original edition links are retained. This must not be republished as complete until collated and authorized.",
-  "sections": [],
+  "rights": "William A. Curtis’s English translation is identified as public domain by L. Dysinger’s historic-text edition; the original ancient Greek is separately public domain. Only the identified English passage is reproduced, not modern editorial introductions or ancillary printed matter.",
+  "full_text_status": "complete",
+  "review_status": "verified_english_edition",
+  "provenance_note": "Text collated from the William A. Curtis English translation reproduced at CCEL and L. Dysinger. This historic English translation circulated online from 2001; a later 2014 reprint exists. The exact designated unit is De oratione §32; this is not the whole treatise.",
+  "sections": [
+    {
+      "label": "De oratione §32",
+      "language": "English · verbatim identified historical edition",
+      "paragraphs": [
+        "A few words may now be added in reference to the direction in which one ought to look in prayer. Of the four directions, the North, South, East, and West, who would not at once admit that the East clearly indicates the duty of praying with the face turned towards it with the symbolic suggestion that the soul is looking upon the dawn of the true light?",
+        "Should anyone, however, prefer to direct his intercessions according to the aperture of the house, whichever way the doors of the house may face, saying that the sight of heaven appeals to one with a certain attraction greater than the view of the wall, and the eastward part of the house having no opening, we may say to him that since it is by human arrangement that houses are open in this or that direction but by nature that the East is preferred to all the other directions, the natural is to be set before the artificial.",
+        "Besides, on that view why should one who wished to pray when in the open country pray to the East in preference to the West? If, in the one case it is reasonable to prefer the East, why should the same not be done in every case? Enough on that subject."
+      ]
+    }
+  ],
+  "english_edition": {
+    "title": "On Prayer (English translation by William A. Curtis; online witness)",
+    "translator": "William A. Curtis",
+    "publisher": "Online witness circulated from 2001; later print Sacred Invocation (2014)",
+    "publication_year": 2014,
+    "source_url": "https://ccel.org/ccel/pearse/morefathers/files/origen_on_prayer_02_text.htm",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "De oratione §32",
+    "verified_against_source": true
+  },
   "context_notes": [
-    "English full text pending verification against a specific named published translation; no editorial working translation is displayed."
-  ]
+    "Section numbers follow De oratione §32; in Curtis’s English arrangement this discussion appears under “Formalities of Prayer: Conclusion”. The translation was circulated as a manuscript before its 2014 printed issue; consult the online witness for its provenance."
+  ],
+  "transcription_integrity_sha256": "25e6ec583135f024b89a9ab4d83b31768a8950f2550b02a9c1d2e264446bb30a"
 }
