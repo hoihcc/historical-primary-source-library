@@ -1,0 +1,40 @@
+{
+  "id": "pliny-natural-history-30",
+  "title": "Natural History, Book XXX",
+  "author": "Pliny the Elder",
+  "date": "First century CE",
+  "period": "Roman Empire",
+  "document_type": "Encyclopedic history",
+  "passage": "Naturalis historia XXX",
+  "citation": "Pliny the Elder, Naturalis historia XXX; consult linked historical edition.",
+  "original_urls": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D30"
+  ],
+  "subjects": [
+    "Magic",
+    "Human sacrifice",
+    "Druidic practices"
+  ],
+  "rights": "Smithsonian and Biodiversity Heritage Library identify the historical Bostock–Riley edition as public domain. The linked digitization may contain uncorrected OCR; compare all chapter transcriptions against the scanned page.",
+  "full_text_status": "pending",
+  "review_status": "needs_verified_english_edition",
+  "provenance_note": "Historic edition published 1855–57; digitized edition linked via BHL. Book XXX must be located within the scanned volumes. Published English transcription remains pending exact passage comparison.",
+  "sections": [],
+  "context_notes": [
+    "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+  ],
+  "english_edition": {
+    "title": "The Natural History of Pliny",
+    "translator": "John Bostock and H. T. Riley",
+    "publication_year": 1855,
+    "source_url": "https://www.biodiversitylibrary.org/item/184332",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Naturalis historia XXX",
+    "verified_against_source": false
+  },
+  "intake": {
+    "allow_private_text_snapshot": true,
+    "automated_capture": "stage_for_review",
+    "publish_automatically": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "strabo-geography-4-4-4-5",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/4d%2A.html",
+  "resolved_source_url": "https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/4d%2A.html",
+  "source_page_title": "LacusCurtius • Strabo's Geography — Book IV Chapter 4",
+  "edition_claim": {
+    "title": "The Geography of Strabo, Loeb Classical Library, vol. II",
+    "translator": "Horace Leonard Jones",
+    "publication_year": 1923,
+    "source_url": "https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/4d%2A.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Geography IV.4.4–5",
+    "verified_against_source": false
+  },
+  "content_type": "text/html",
+  "response_sha256": "81b102373d10bd1c5bc6ea9d633b2412b0376f50e6d829305aa5d851862fc8ac",
+  "text_sha256": "c602f5b5f25c168aa228f60ddfc249b7fbd5e915dd194d27a2f1992bbe828b1b",
+  "bytes_received": 51632,
+  "text_characters": 240771,
+  "private_text_snapshot_saved": true,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-07T21:13:54.993819+00:00"
+}

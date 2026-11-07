@@ -1,0 +1,28 @@
+{
+  "id": "tertullian-ad-nationes-1-13",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html",
+  "resolved_source_url": "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html",
+  "source_page_title": "Tertullian: Ad Nationes -\n        Christian Classics Ethereal Library",
+  "edition_claim": {
+    "title": "Ad Nationes, in Ante-Nicene Christian Library, vol. XI; reprinted in Ante-Nicene Fathers, vol. III",
+    "translator": "Peter Holmes",
+    "publication_year": 1869,
+    "source_url": "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Ad Nationes I.13",
+    "verified_against_source": false
+  },
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "d0ebf96fa74878acd811d814fe82a999416971981ef8785006e05cc821068586",
+  "text_sha256": "dea06f0486acd3eaa1c3268db6bdba51d24c9d378c454be9d827e48e7edbffe2",
+  "bytes_received": 31428,
+  "text_characters": 1826,
+  "private_text_snapshot_saved": true,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-07T21:13:55.876348+00:00"
+}

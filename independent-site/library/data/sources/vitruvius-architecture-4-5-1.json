@@ -1,0 +1,39 @@
+{
+  "id": "vitruvius-architecture-4-5-1",
+  "title": "On Architecture IV.5.1",
+  "author": "Vitruvius",
+  "date": "First century BCE",
+  "period": "Roman Republic",
+  "document_type": "Architectural treatise",
+  "passage": "De architectura IV.5.1",
+  "citation": "Vitruvius, De architectura IV.5.1; consult linked historical edition.",
+  "original_urls": [
+    "https://lexundria.com/vitr/4.5/cf"
+  ],
+  "subjects": [
+    "Temple orientation",
+    "Solar imagery"
+  ],
+  "rights": "English translation first published in 1826 and public domain. The linked page also contains a separate Morgan translation; do not merge the two.",
+  "full_text_status": "pending",
+  "review_status": "needs_verified_english_edition",
+  "provenance_note": "Use Gwilt translation as the designated text; Morgan translation remains a separate witness. Published English transcription remains pending exact passage comparison.",
+  "sections": [],
+  "context_notes": [
+    "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+  ],
+  "english_edition": {
+    "title": "The Architecture of Marcus Vitruvius Pollio, in Ten Books",
+    "translator": "Joseph Gwilt",
+    "publication_year": 1826,
+    "source_url": "https://lexundria.com/vitr/4.5/cf",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "De architectura IV.5.1",
+    "verified_against_source": false
+  },
+  "intake": {
+    "allow_private_text_snapshot": true,
+    "automated_capture": "stage_for_review",
+    "publish_automatically": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "diodorus-library-5-31-32",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html",
+  "resolved_source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html",
+  "source_page_title": "LacusCurtius • Diodorus Siculus — Book V Chapters 19‑40",
+  "edition_claim": {
+    "title": "The Library of History, Loeb Classical Library, vol. III",
+    "translator": "C. H. Oldfather",
+    "publication_year": 1939,
+    "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Bibliotheca historica V.31–32",
+    "verified_against_source": false
+  },
+  "content_type": "text/html",
+  "response_sha256": "dc7434e93e224e5c17d3e480b9e6300ab4d946dc3ae7f046a078351358d9d435",
+  "text_sha256": "b7a434376493c183c7bb971cfd9aa0203be6898f2e654c0e64c807ccd95424ee",
+  "bytes_received": 106857,
+  "text_characters": 1336089,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-07T21:13:54.372387+00:00"
+}

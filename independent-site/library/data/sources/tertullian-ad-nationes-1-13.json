@@ -1,0 +1,39 @@
+{
+  "id": "tertullian-ad-nationes-1-13",
+  "title": "Ad Nationes, Book I, Chapter 13",
+  "author": "Tertullian",
+  "date": "Late second or early third century CE",
+  "period": "Early Christianity",
+  "document_type": "Apologetic treatise",
+  "passage": "Ad Nationes I.13",
+  "citation": "Tertullian, Ad Nationes I.13; consult linked historical edition.",
+  "original_urls": [
+    "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html"
+  ],
+  "subjects": [
+    "Eastward prayer",
+    "Sunday worship"
+  ],
+  "rights": "English translation of 1869, reprinted 1885; public-domain historical English edition. Verify chapter boundaries and preserve annotations as separate editorial notes.",
+  "full_text_status": "pending",
+  "review_status": "needs_verified_english_edition",
+  "provenance_note": "Peter Holmes translation listed and checked by Tertullian Project. Published English transcription remains pending exact passage comparison.",
+  "sections": [],
+  "context_notes": [
+    "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+  ],
+  "english_edition": {
+    "title": "Ad Nationes, in Ante-Nicene Christian Library, vol. XI; reprinted in Ante-Nicene Fathers, vol. III",
+    "translator": "Peter Holmes",
+    "publication_year": 1869,
+    "source_url": "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Ad Nationes I.13",
+    "verified_against_source": false
+  },
+  "intake": {
+    "allow_private_text_snapshot": true,
+    "automated_capture": "stage_for_review",
+    "publish_automatically": false
+  }
+}

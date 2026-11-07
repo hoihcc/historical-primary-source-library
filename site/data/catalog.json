@@ -7,52 +7,189 @@
     "period": "Roman Republic",
     "document_type": "Historical narrative",
     "passage": "Commentarii de bello Gallico VI.16",
-    "citation": "Julius Caesar, Commentarii de bello Gallico 6.16, with Latin text at Dickinson College Commentaries.",
+    "citation": "Julius Caesar, The Gallic War VI.16, translated by W. A. McDevitte and W. S. Bohn, Caesar’s Commentaries on the Gallic and Civil Wars (New York: Harper & Brothers, 1869).",
     "original_urls": [
-      "https://dcc.dickinson.edu/caesar/book-6/chapter-6-16",
-      "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16"
+      "https://classics.mit.edu/Caesar/gallic.6.6.html",
+      "https://catalog.perseus.tufts.edu/catalog/urn:cts:latinLit:phi0448.phi001.perseus-eng1",
+      "https://dcc.dickinson.edu/caesar/book-6/chapter-6-16"
     ],
     "subjects": [
       "Roman accounts of Gaul",
-      "Sacrifice",
       "Druids",
+      "Human sacrifice",
       "Halloween research"
     ],
-    "rights": "Ancient original-language text is public domain. A specific published English edition must be identified and its republication rights verified before depositing a full English transcription.",
+    "rights": "Public-domain published English translation. This record reproduces only the identified passage, not the entire work.",
+    "full_text_status": "complete",
+    "review_status": "verified_english_edition",
+    "provenance_note": "English text transcribed from the identified historical English translation in the linked online edition. A complete designated unit only; neither a new translation nor a paraphrase.",
+    "sections": [
+      {
+        "label": "Commentarii de bello Gallico VI.16",
+        "language": "English · verbatim identified historical edition",
+        "paragraphs": [
+          "The nation of all the Gauls is extremely devoted to superstitious rites; and on that account they who are troubled with unusually severe diseases, and they who are engaged in battles and dangers, either sacrifice men as victims, or vow that they will sacrifice them, and employ the Druids as the performers of those sacrifices; because they think that unless the life of a man be offered for the life of a man, the mind of the immortal gods can not be rendered propitious, and they have sacrifices of that kind ordained for national purposes. Others have figures of vast size, the limbs of which formed of osiers they fill with living men, which being set on fire, the men perish enveloped in the flames. They consider that the oblation of such as have been taken in theft, or in robbery, or any other offense, is more acceptable to the immortal gods; but when a supply of that class is wanting, they have recourse to the oblation of even the innocent."
+        ]
+      }
+    ],
+    "english_edition": {
+      "title": "Caesar’s Commentaries on the Gallic and Civil Wars",
+      "translator": "W. A. McDevitte and W. S. Bohn",
+      "publisher": "Harper & Brothers, New York",
+      "publication_year": 1869,
+      "source_url": "https://classics.mit.edu/Caesar/gallic.6.6.html",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Commentarii de bello Gallico VI.16",
+      "verified_against_source": true
+    },
+    "context_notes": [],
+    "transcription_integrity_sha256": "19e4ae1da916f89a693bf660095263f4f1c60614794d885afb2a876570e72213"
+  },
+  {
+    "id": "diodorus-library-5-31-32",
+    "title": "Library of History V.31–32",
+    "author": "Diodorus Siculus",
+    "date": "First century BCE",
+    "period": "Classical antiquity",
+    "document_type": "Historical narrative",
+    "passage": "Bibliotheca historica V.31–32",
+    "citation": "Diodorus Siculus, Bibliotheca historica V.31–32; consult linked historical edition.",
+    "original_urls": [
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html"
+    ],
+    "subjects": [
+      "Druids",
+      "Divination",
+      "Human sacrifice"
+    ],
+    "rights": "The source page describes this 1939 English edition as public domain; US rights should be independently checked before reproducing the complete English text.",
     "full_text_status": "pending",
     "review_status": "needs_verified_english_edition",
-    "provenance_note": "Full English passage temporarily withdrawn: the previous prototype supplied an independent working translation rather than a verified verbatim transcription of an identified published English edition. The original edition links are retained. This must not be republished as complete until collated and authorized.",
+    "provenance_note": "Loeb 1939 edition is displayed online. Rights review must be separate from locating the source. Published English transcription remains pending exact passage comparison.",
     "sections": [],
     "context_notes": [
-      "English full text pending verification against a specific named published translation; no editorial working translation is displayed."
-    ]
+      "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+    ],
+    "english_edition": {
+      "title": "The Library of History, Loeb Classical Library, vol. III",
+      "translator": "C. H. Oldfather",
+      "publication_year": 1939,
+      "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Bibliotheca historica V.31–32",
+      "verified_against_source": false
+    },
+    "intake": {
+      "allow_private_text_snapshot": false,
+      "automated_capture": "stage_for_review",
+      "publish_automatically": false
+    }
   },
   {
     "id": "gregory-mellitus-601",
-    "title": "Letter of Gregory I to Mellitus (601 CE)",
-    "author": "Gregory I, Bishop of Rome",
+    "title": "Gregory I, Letter to Mellitus (601 CE)",
+    "author": "Gregory I",
     "date": "601 CE",
-    "period": "Early medieval Europe",
-    "document_type": "Papal letter (transmitted by Bede)",
-    "passage": "Registrum epistolarum XI.76; Bede, Historia ecclesiastica I.30",
-    "citation": "Gregory I, letter to Mellitus (601), preserved in Bede, Ecclesiastical History of the English People I.30. A. M. Sellar translation, 1907 (public domain in the United States).",
+    "period": "Early medieval Christianity",
+    "document_type": "Papal letter",
+    "passage": "Registrum Epistolarum XI.76 (also Bede, Ecclesiastical History I.30)",
+    "citation": "Gregory the Great, Register of Letters XI.76, English translation by James Barmby in Nicene and Post-Nicene Fathers, Second Series, vol. XIII (1898).",
     "original_urls": [
-      "https://original.sacred-texts.com/chr/bede/hist032.htm",
-      "https://www.ccel.org/ccel/bede/history.all.html"
+      "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIII/Gregory_the_Great/Book_XI/Letter_36",
+      "https://www.newadvent.org/fathers/360211076.htm",
+      "https://sourcebooks.fordham.edu/basis/bede-book1.asp"
     ],
     "subjects": [
-      "Missionary adaptation",
+      "Missionary policy",
       "Pagan temples",
-      "Relics",
-      "Conversion"
+      "Religious adaptation",
+      "Sunday worship"
     ],
-    "rights": "1907 Sellar translation generally public domain in the United States; full verified transcription pending ingestion.",
-    "full_text_status": "pending",
-    "review_status": "needs_transcription",
-    "provenance_note": "The original complete letter is accessible from the linked public-domain edition. The complete text has not been reproduced locally in this prototype.",
+    "rights": "Public-domain published English translation. This record reproduces only the identified passage, not the entire work.",
+    "full_text_status": "complete",
+    "review_status": "verified_english_edition",
+    "provenance_note": "Complete Gregory XI.76 English text and separate historic editorial footnote, transcribed from the printed Barmby translation as reproduced in the Wikisource NPNF II volume XIII. Preserve “thee,” “thy,” and “fulness” rather than modernization in derivative websites. Bede I.30 is a different historical witness and has not been fused into the transcription.",
+    "sections": [
+      {
+        "label": "Book XI. Epistle LXXVI. To Mellitus, Abbot.",
+        "language": "English · James Barmby · NPNF2 XIII (1898)",
+        "paragraphs": [
+          "Since the departure of our congregation, which is with thee, we have been in a state of great suspense from having heard nothing of the success of your journey. But when Almighty God shall have brought you to our most reverend brother the bishop Augustine, tell him that I have long been considering with myself about the case of the Angli; to wit, that the temples of idols in that nation should not be destroyed, but that the idols themselves that are in them should be. Let blessed water be prepared, and sprinkled in these temples, and altars constructed, and relics deposited, since, if these same temples are well built, it is needful that they should be transferred from the worship of idols to the service of the true God; that, when the people themselves see that these temples are not destroyed, they may put away error from their heart, and, knowing and adoring the true God, may have recourse with the more familiarity to the places they have been accustomed to. And, since they are wont to kill many oxen in sacrifice to demons, they should have also some solemnity of this kind in a changed form, so that on the day of dedication, or on the anniversaries of the holy martyrs whose relics are deposited there, they may make for themselves tents of the branches of trees around these temples that have been changed into churches, and celebrate the solemnity with religious feasts. Nor let them any longer sacrifice animals to the devil, but slay animals to the praise of God for their own eating, and return thanks to the Giver of all for their fulness, so that, while some joys are reserved to them outwardly, they may be able the more easily to incline their minds to inward joys. For it is undoubtedly impossible to cut away everything at once from hard hearts, since one who strives to ascend to the highest place must needs rise by steps or paces, and not by leaps. Thus to the people of Israel in Egypt the Lord did indeed make Himself known; but still He reserved to them in His own worship the use of the sacrifices which they were accustomed to offer to the devil, enjoining them to immolate animals in sacrifice to Himself; to the end that, their hearts being changed, they should omit some things in the sacrifice and retain others, so that, though the animals were the same as what they had been accustomed to offer, nevertheless, as they immolated them to God and not to idols, they should be no longer the same sacrifices. This then it is necessary for thy Love to say to our aforesaid brother, that he, being now in that country, may consider well how he should arrange all things. God keep thee safe, most beloved son. Given this 15th day of the Kalends of July, the 19th year of the empire of our most pious lord Mauricius Tiberius Augustus, the 18th year after the consulship of the same our lord, Indiction 4."
+        ]
+      },
+      {
+        "label": "Editorial footnote (James Barmby’s edition)",
+        "language": "English · historical editor’s note (not part of the letter)",
+        "paragraphs": [
+          "This letter was sent after the departure of Mellitus with the band of new missionaries from Rome to Britain (see Prolegomena, p. xxvi.), being intended to reach him while still in France. In the date given at the end there is evidently an error with regard to the day of the month. For several of the letters sent by Mellitus being dated 10 Kal. Jul. (i.e. June 22), this, which was subsequent, cannot have been originally dated xv Kal. Jul. (i.e. June 17). The Indiction is given correctly. Gregory had directed King Ethelbert (XI. 66) to destroy the heathen temples. He now sees reason to modify any such orders."
+        ]
+      }
+    ],
+    "english_edition": {
+      "title": "Gregory the Great, Register of Letters, in Nicene and Post-Nicene Fathers, Second Series, vol. XIII",
+      "translator": "James Barmby",
+      "publisher": "Christian Literature Publishing Co., Buffalo",
+      "publication_year": 1898,
+      "source_url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIII/Gregory_the_Great/Book_XI/Letter_36",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Registrum Epistolarum XI.76 (also Bede, Ecclesiastical History I.30)",
+      "verified_against_source": true
+    },
     "context_notes": [
-      "Gregory instructs Mellitus to retain suitable temple buildings after removing idols; the letter describes consecrated water, altars, relics, and converted feasting practices."
-    ]
+      "The edition numbers this letter Epistle LXXVI; Wikisource places it at Book XI / Letter 36 as its internal page sequence. Bede I.30 preserves a separate version of the letter."
+    ],
+    "transcription_integrity_sha256": "7d247b83b502a155ab032726481a7cd0684a7eeda14265e04e5b61ea3fca3286"
+  },
+  {
+    "id": "gregory-sabbath-letter-13-1",
+    "title": "Gregory I, Letter to the Roman Citizens on Sabbath Rest",
+    "author": "Gregory I",
+    "date": "Late sixth or early seventh century CE",
+    "period": "Early medieval Christianity",
+    "document_type": "Papal letter",
+    "passage": "Registrum Epistolarum XIII.1",
+    "citation": "Gregory the Great, Register of Letters XIII.1, English translation by James Barmby in Nicene and Post-Nicene Fathers, Second Series, vol. XIII (1898).",
+    "original_urls": [
+      "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIII/Gregory_the_Great/Book_XIII/Letter_1",
+      "https://www.newadvent.org/fathers/360213001.htm"
+    ],
+    "subjects": [
+      "Sabbath",
+      "Sunday worship",
+      "Ecclesiastical authority"
+    ],
+    "rights": "Public-domain published English translation. This record reproduces only the identified passage, not the entire work.",
+    "full_text_status": "complete",
+    "review_status": "verified_english_edition",
+    "provenance_note": "Transcribed from the public-domain published English translation by James Barmby, as reproduced in the Wikisource NPNF volume XIII edition. The source-language original is not reproduced here. Scripture citations retain the historical printed edition’s references rather than the updated wording of a modern mirror. Corrected the English-edition source link from the generic Book XI page to the exact Book XIII, Letter 1 edition witness.",
+    "sections": [
+      {
+        "label": "Book XIII. Epistle I. To the Roman Citizens.",
+        "language": "English · James Barmby · NPNF2 XIII (1898)",
+        "paragraphs": [
+          "Gregory, servant of the servants of God, to his most beloved sons the Roman citizens.",
+          "It has come to my ears that certain men of perverse spirit have sown among you some things that are wrong and opposed to the holy faith, so as to forbid any work being done on the Sabbath day. What else can I call these but preachers of Antichrist, who, when he comes, will cause the Sabbath day as well as the Lord’s day to be kept free from all work. For, because he pretends to die and rise again, he wishes the Lord’s day to be had in reverence; and, because he compels the people to judaize that he may bring back the outward rite of the law, and subject the perfidy of the Jews to himself, he wishes the Sabbath to be observed.",
+          "For this which is said by the prophet, Ye shall bring in no burden through your gates on the Sabbath day (Jerem. xvii. 24), could be held to as long as it was lawful for the law to be observed according to the letter. But after that the grace of Almighty God, our Lord Jesus Christ has appeared, the commandments of the law which were spoken figuratively cannot be kept according to the letter. For, if any one says that this about the Sabbath is to be kept, he must needs say that carnal sacrifices are to be offered: he must say too that the commandment about the circumcision of the body is still to be retained. But let him hear the Apostle Paul saying in opposition to him, If ye be circumcised, Christ profiteth you nothing (Galat. v. 2).",
+          "We therefore accept spiritually, and hold spiritually, this which is written about the Sabbath. For the Sabbath means rest. But we have the true Sabbath in our Redeemer Himself, the Lord Jesus Christ. And whoso acknowledges the light of faith in Him, if he draws the sins of concupiscence through his eyes into his soul, he introduces burdens through the gates on the Sabbath day. We introduce, then, no burden through the gates on the Sabbath day if we draw no weights of sin through the bodily senses to the soul. For we read that the same our Lord and Redeemer did many works on the Sabbath day, so that he reproved the Jews, saying, Which of you doth not loose his ox or his ass on the Sabbath day, and lead him away to watering (Luke xiii. 15)? If, then, the very Truth in person commanded that the Sabbath should not be kept according to the letter, whoso keeps the rest of the Sabbath according to the letter of the law, whom else does he contradict but the Truth himself?",
+          "Another thing also has been brought to my knowledge; namely that it has been preached to you by perverse men that no one ought to wash on the Lord’s day. And indeed if any one craves to wash for luxury and pleasure, neither on any other day do we allow this to be done. But if it is for bodily need, neither on the Lord’s day do we forbid it. For it is written, No man ever hated his own flesh, but nourisheth it and cherisheth it (Ephes. v. 29). And again it is written, Make not provision for the flesh to fulfil the lusts thereof (Rom. xiii. 14). He, then, who forbids provision for the flesh in the lusts thereof certainly allows it in the needs thereof. For, if it is sin to wash the body on the Lord’s day, neither ought the face to be washed on that day. But if this is allowed for a part of the body, why is it denied for the whole body when need requires? On the Lord’s day, however, there should be a cessation of earthly labour, and attention given in every way to prayers, so that if anything is done negligently during the six days, it may be expiated by supplications on the day of the Lord’s resurrection.",
+          "These things, most dear sons, being endowed with sure constancy and right faith, observe; despise the words of foolish men, and give not easy belief to all that you hear of having been said by them; but weigh it in the scale of reason, so that, while in firm stability you resist the wind of error you may be able to attain to the solid joys of the heavenly kingdom."
+        ]
+      }
+    ],
+    "english_edition": {
+      "title": "Gregory the Great, Register of Letters, in Nicene and Post-Nicene Fathers, Second Series, vol. XIII",
+      "translator": "James Barmby",
+      "publisher": "Christian Literature Publishing Co., Buffalo",
+      "publication_year": 1898,
+      "source_url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_XIII/Gregory_the_Great/Book_XIII/Letter_1",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Registrum Epistolarum XIII.1",
+      "verified_against_source": true
+    },
+    "context_notes": [
+      "The published edition contains the manuscript note: “In two mss., one Colbert, and Vatic. F., ‘mense Septembri, indict. 6.’” This belongs to the editor, not Gregory’s address."
+    ],
+    "transcription_integrity_sha256": "1a9a22887e77db0b1bc9b5a694dc6842e67c33ac92572ccc0bb8af502318cc4a"
   },
   {
     "id": "laodicea-canon-16",
@@ -99,7 +236,8 @@
     },
     "context_notes": [
       "The related Ancient Epitome and historical commentary are accessible at the linked original edition; they are not included in this transcription."
-    ]
+    ],
+    "transcription_integrity_sha256": "195c4d35736a0da2fbcb779bcede365b9d1a9d57139c964422643cc33a2ef214"
   },
   {
     "id": "laodicea-canon-29",
@@ -154,34 +292,214 @@
     },
     "context_notes": [
       "Balsamon (later commentary): consult the linked edition for the separate complete commentary. Full republication is pending transcription; it is not part of the original canon."
-    ]
+    ],
+    "transcription_integrity_sha256": "e5aef0c057ee1ed0972a00cd5d4e465a3052e1bfe05447333a6df78401b1c8ad"
   },
   {
     "id": "origen-on-prayer-32",
     "title": "On Prayer, §32: The Direction of Prayer",
     "author": "Origen of Alexandria",
-    "date": "Early third century CE",
+    "date": "Third century CE",
     "period": "Early Christian period",
     "document_type": "Patristic treatise",
-    "passage": "De oratione §32 (eastward prayer; numbering varies by edition)",
-    "citation": "Origen, De oratione §32; consult Greek text and manuscript/edition details in the linked primary-source record.",
+    "passage": "De oratione §32",
+    "citation": "Origen, De oratione §32, English translation by William A. Curtis, circulated online from 2001 (also published as Sacred Invocation: Origen on Prayer, 2014).",
     "original_urls": [
-      "https://catholiclibrary.org/library/view?chunk.id=00000097&docId=%2FFathers-Synchronized-EN%2FOrigenes__De_oratione.en.html",
-      "https://earlychurchtexts.com/public/origen_on_prayer.htm",
-      "https://viapatrum.org/works/origen-on-prayer/32/"
+      "https://ccel.org/ccel/pearse/morefathers/files/origen_on_prayer_02_text.htm",
+      "https://www.ldysinger.com/@texts/0250_origen/prayer/01_prayer_28-34.htm",
+      "https://earlychurchtexts.com/public/origen_on_prayer.htm"
     ],
     "subjects": [
       "Prayer direction",
       "Early Christianity",
       "Solar symbolism"
     ],
-    "rights": "Ancient original-language text is public domain. A specific published English edition must be identified and its republication rights verified before depositing a full English transcription.",
+    "rights": "William A. Curtis’s English translation is identified as public domain by L. Dysinger’s historic-text edition; the original ancient Greek is separately public domain. Only the identified English passage is reproduced, not modern editorial introductions or ancillary printed matter.",
+    "full_text_status": "complete",
+    "review_status": "verified_english_edition",
+    "provenance_note": "Text collated from the William A. Curtis English translation reproduced at CCEL and L. Dysinger. This historic English translation circulated online from 2001; a later 2014 reprint exists. The exact designated unit is De oratione §32; this is not the whole treatise.",
+    "sections": [
+      {
+        "label": "De oratione §32",
+        "language": "English · verbatim identified historical edition",
+        "paragraphs": [
+          "A few words may now be added in reference to the direction in which one ought to look in prayer. Of the four directions, the North, South, East, and West, who would not at once admit that the East clearly indicates the duty of praying with the face turned towards it with the symbolic suggestion that the soul is looking upon the dawn of the true light?",
+          "Should anyone, however, prefer to direct his intercessions according to the aperture of the house, whichever way the doors of the house may face, saying that the sight of heaven appeals to one with a certain attraction greater than the view of the wall, and the eastward part of the house having no opening, we may say to him that since it is by human arrangement that houses are open in this or that direction but by nature that the East is preferred to all the other directions, the natural is to be set before the artificial.",
+          "Besides, on that view why should one who wished to pray when in the open country pray to the East in preference to the West? If, in the one case it is reasonable to prefer the East, why should the same not be done in every case? Enough on that subject."
+        ]
+      }
+    ],
+    "english_edition": {
+      "title": "On Prayer (English translation by William A. Curtis; online witness)",
+      "translator": "William A. Curtis",
+      "publisher": "Online witness circulated from 2001; later print Sacred Invocation (2014)",
+      "publication_year": 2014,
+      "source_url": "https://ccel.org/ccel/pearse/morefathers/files/origen_on_prayer_02_text.htm",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "De oratione §32",
+      "verified_against_source": true
+    },
+    "context_notes": [
+      "Section numbers follow De oratione §32; in Curtis’s English arrangement this discussion appears under “Formalities of Prayer: Conclusion”. The translation was circulated as a manuscript before its 2014 printed issue; consult the online witness for its provenance."
+    ],
+    "transcription_integrity_sha256": "25e6ec583135f024b89a9ab4d83b31768a8950f2550b02a9c1d2e264446bb30a"
+  },
+  {
+    "id": "pliny-natural-history-30",
+    "title": "Natural History, Book XXX",
+    "author": "Pliny the Elder",
+    "date": "First century CE",
+    "period": "Roman Empire",
+    "document_type": "Encyclopedic history",
+    "passage": "Naturalis historia XXX",
+    "citation": "Pliny the Elder, Naturalis historia XXX; consult linked historical edition.",
+    "original_urls": [
+      "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D30"
+    ],
+    "subjects": [
+      "Magic",
+      "Human sacrifice",
+      "Druidic practices"
+    ],
+    "rights": "Smithsonian and Biodiversity Heritage Library identify the historical Bostock–Riley edition as public domain. The linked digitization may contain uncorrected OCR; compare all chapter transcriptions against the scanned page.",
     "full_text_status": "pending",
     "review_status": "needs_verified_english_edition",
-    "provenance_note": "Full English passage temporarily withdrawn: the previous prototype supplied an independent working translation rather than a verified verbatim transcription of an identified published English edition. The original edition links are retained. This must not be republished as complete until collated and authorized.",
+    "provenance_note": "Historic edition published 1855–57; digitized edition linked via BHL. Book XXX must be located within the scanned volumes. Published English transcription remains pending exact passage comparison.",
     "sections": [],
     "context_notes": [
-      "English full text pending verification against a specific named published translation; no editorial working translation is displayed."
-    ]
+      "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+    ],
+    "english_edition": {
+      "title": "The Natural History of Pliny",
+      "translator": "John Bostock and H. T. Riley",
+      "publication_year": 1855,
+      "source_url": "https://www.biodiversitylibrary.org/item/184332",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Naturalis historia XXX",
+      "verified_against_source": false
+    },
+    "intake": {
+      "allow_private_text_snapshot": true,
+      "automated_capture": "stage_for_review",
+      "publish_automatically": false
+    }
+  },
+  {
+    "id": "strabo-geography-4-4-4-5",
+    "title": "Geography IV.4.4–5",
+    "author": "Strabo",
+    "date": "First century BCE–first century CE",
+    "period": "Classical antiquity",
+    "document_type": "Geographical history",
+    "passage": "Geography IV.4.4–5",
+    "citation": "Strabo, Geography IV.4.4–5; consult linked historical edition.",
+    "original_urls": [
+      "https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/4d%2A.html"
+    ],
+    "subjects": [
+      "Druids",
+      "Human sacrifice",
+      "Gaul"
+    ],
+    "rights": "1923 English edition is an older English translation; verify republication rights and exact section boundaries before certifying the archived text.",
+    "full_text_status": "pending",
+    "review_status": "needs_verified_english_edition",
+    "provenance_note": "The linked English edition identifies volume II (1923). Published English transcription remains pending exact passage comparison.",
+    "sections": [],
+    "context_notes": [
+      "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+    ],
+    "english_edition": {
+      "title": "The Geography of Strabo, Loeb Classical Library, vol. II",
+      "translator": "Horace Leonard Jones",
+      "publication_year": 1923,
+      "source_url": "https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/4d%2A.html",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Geography IV.4.4–5",
+      "verified_against_source": false
+    },
+    "intake": {
+      "allow_private_text_snapshot": true,
+      "automated_capture": "stage_for_review",
+      "publish_automatically": false
+    }
+  },
+  {
+    "id": "tertullian-ad-nationes-1-13",
+    "title": "Ad Nationes, Book I, Chapter 13",
+    "author": "Tertullian",
+    "date": "Late second or early third century CE",
+    "period": "Early Christianity",
+    "document_type": "Apologetic treatise",
+    "passage": "Ad Nationes I.13",
+    "citation": "Tertullian, Ad Nationes I.13; consult linked historical edition.",
+    "original_urls": [
+      "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html"
+    ],
+    "subjects": [
+      "Eastward prayer",
+      "Sunday worship"
+    ],
+    "rights": "English translation of 1869, reprinted 1885; public-domain historical English edition. Verify chapter boundaries and preserve annotations as separate editorial notes.",
+    "full_text_status": "pending",
+    "review_status": "needs_verified_english_edition",
+    "provenance_note": "Peter Holmes translation listed and checked by Tertullian Project. Published English transcription remains pending exact passage comparison.",
+    "sections": [],
+    "context_notes": [
+      "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+    ],
+    "english_edition": {
+      "title": "Ad Nationes, in Ante-Nicene Christian Library, vol. XI; reprinted in Ante-Nicene Fathers, vol. III",
+      "translator": "Peter Holmes",
+      "publication_year": 1869,
+      "source_url": "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "Ad Nationes I.13",
+      "verified_against_source": false
+    },
+    "intake": {
+      "allow_private_text_snapshot": true,
+      "automated_capture": "stage_for_review",
+      "publish_automatically": false
+    }
+  },
+  {
+    "id": "vitruvius-architecture-4-5-1",
+    "title": "On Architecture IV.5.1",
+    "author": "Vitruvius",
+    "date": "First century BCE",
+    "period": "Roman Republic",
+    "document_type": "Architectural treatise",
+    "passage": "De architectura IV.5.1",
+    "citation": "Vitruvius, De architectura IV.5.1; consult linked historical edition.",
+    "original_urls": [
+      "https://lexundria.com/vitr/4.5/cf"
+    ],
+    "subjects": [
+      "Temple orientation",
+      "Solar imagery"
+    ],
+    "rights": "English translation first published in 1826 and public domain. The linked page also contains a separate Morgan translation; do not merge the two.",
+    "full_text_status": "pending",
+    "review_status": "needs_verified_english_edition",
+    "provenance_note": "Use Gwilt translation as the designated text; Morgan translation remains a separate witness. Published English transcription remains pending exact passage comparison.",
+    "sections": [],
+    "context_notes": [
+      "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+    ],
+    "english_edition": {
+      "title": "The Architecture of Marcus Vitruvius Pollio, in Ten Books",
+      "translator": "Joseph Gwilt",
+      "publication_year": 1826,
+      "source_url": "https://lexundria.com/vitr/4.5/cf",
+      "text_type": "published_english_translation",
+      "transcribed_unit": "De architectura IV.5.1",
+      "verified_against_source": false
+    },
+    "intake": {
+      "allow_private_text_snapshot": true,
+      "automated_capture": "stage_for_review",
+      "publish_automatically": false
+    }
   }
 ]

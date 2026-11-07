@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Old+Standard+TT:wght@400;700&display=swap');
+*,*::before,*::after{box-sizing:border-box}html{background:#fff}body{margin:0;color:#000;background:#fff;font:19px/1.65 'Old Standard TT',Georgia,serif;overflow-wrap:anywhere}
+a{color:#000;text-decoration:underline;text-underline-offset:3px}.independent-nav{max-width:850px;margin:0 auto;border-bottom:1px solid #000;padding:15px 18px;font:15px/1.6 'Old Standard TT',Georgia,serif}
+.independent-nav span{margin:0 9px}.independent-home{width:min(840px,100%);padding:65px clamp(20px,5vw,62px) 80px;margin:auto}
+.independent-home h1{font:500 clamp(46px,7vw,73px)/1 'Cormorant Garamond',Georgia,serif;margin:20px 0 25px}
+.independent-home h2{font:600 37px/1.2 'Cormorant Garamond',Georgia,serif;margin:28px 0}
+.independent-home .eyebrow{font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.independent-home .lead{font-size:21px;line-height:1.6}.independent-home .rule{height:1px;background:#000;margin:37px 0}
+.independent-home .index-list{padding-left:24px}.independent-home li{padding:14px 0;border-bottom:1px solid #aaa}
+.revision-warning{max-width:850px;margin:10px auto;padding:12px 20px;border:1px solid #000;font-size:15px}.index-info{display:block;font-size:14px}.archive-note{font-size:15px;margin-top:45px}.archive-library-link{margin-top:35px}
+@media(max-width:540px){.independent-home{padding-top:45px}.independent-home .lead{font-size:19px}}
+@media print{.independent-nav{display:none}}

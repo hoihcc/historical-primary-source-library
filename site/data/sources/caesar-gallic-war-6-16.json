@@ -6,23 +6,41 @@
   "period": "Roman Republic",
   "document_type": "Historical narrative",
   "passage": "Commentarii de bello Gallico VI.16",
-  "citation": "Julius Caesar, Commentarii de bello Gallico 6.16, with Latin text at Dickinson College Commentaries.",
+  "citation": "Julius Caesar, The Gallic War VI.16, translated by W. A. McDevitte and W. S. Bohn, Caesar’s Commentaries on the Gallic and Civil Wars (New York: Harper & Brothers, 1869).",
   "original_urls": [
-    "https://dcc.dickinson.edu/caesar/book-6/chapter-6-16",
-    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16"
+    "https://classics.mit.edu/Caesar/gallic.6.6.html",
+    "https://catalog.perseus.tufts.edu/catalog/urn:cts:latinLit:phi0448.phi001.perseus-eng1",
+    "https://dcc.dickinson.edu/caesar/book-6/chapter-6-16"
   ],
   "subjects": [
     "Roman accounts of Gaul",
-    "Sacrifice",
     "Druids",
+    "Human sacrifice",
     "Halloween research"
   ],
-  "rights": "Ancient original-language text is public domain. A specific published English edition must be identified and its republication rights verified before depositing a full English transcription.",
-  "full_text_status": "pending",
-  "review_status": "needs_verified_english_edition",
-  "provenance_note": "Full English passage temporarily withdrawn: the previous prototype supplied an independent working translation rather than a verified verbatim transcription of an identified published English edition. The original edition links are retained. This must not be republished as complete until collated and authorized.",
-  "sections": [],
-  "context_notes": [
-    "English full text pending verification against a specific named published translation; no editorial working translation is displayed."
-  ]
+  "rights": "Public-domain published English translation. This record reproduces only the identified passage, not the entire work.",
+  "full_text_status": "complete",
+  "review_status": "verified_english_edition",
+  "provenance_note": "English text transcribed from the identified historical English translation in the linked online edition. A complete designated unit only; neither a new translation nor a paraphrase.",
+  "sections": [
+    {
+      "label": "Commentarii de bello Gallico VI.16",
+      "language": "English · verbatim identified historical edition",
+      "paragraphs": [
+        "The nation of all the Gauls is extremely devoted to superstitious rites; and on that account they who are troubled with unusually severe diseases, and they who are engaged in battles and dangers, either sacrifice men as victims, or vow that they will sacrifice them, and employ the Druids as the performers of those sacrifices; because they think that unless the life of a man be offered for the life of a man, the mind of the immortal gods can not be rendered propitious, and they have sacrifices of that kind ordained for national purposes. Others have figures of vast size, the limbs of which formed of osiers they fill with living men, which being set on fire, the men perish enveloped in the flames. They consider that the oblation of such as have been taken in theft, or in robbery, or any other offense, is more acceptable to the immortal gods; but when a supply of that class is wanting, they have recourse to the oblation of even the innocent."
+      ]
+    }
+  ],
+  "english_edition": {
+    "title": "Caesar’s Commentaries on the Gallic and Civil Wars",
+    "translator": "W. A. McDevitte and W. S. Bohn",
+    "publisher": "Harper & Brothers, New York",
+    "publication_year": 1869,
+    "source_url": "https://classics.mit.edu/Caesar/gallic.6.6.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Commentarii de bello Gallico VI.16",
+    "verified_against_source": true
+  },
+  "context_notes": [],
+  "transcription_integrity_sha256": "19e4ae1da916f89a693bf660095263f4f1c60614794d885afb2a876570e72213"
 }

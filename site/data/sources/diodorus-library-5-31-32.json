@@ -1,0 +1,40 @@
+{
+  "id": "diodorus-library-5-31-32",
+  "title": "Library of History V.31–32",
+  "author": "Diodorus Siculus",
+  "date": "First century BCE",
+  "period": "Classical antiquity",
+  "document_type": "Historical narrative",
+  "passage": "Bibliotheca historica V.31–32",
+  "citation": "Diodorus Siculus, Bibliotheca historica V.31–32; consult linked historical edition.",
+  "original_urls": [
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html"
+  ],
+  "subjects": [
+    "Druids",
+    "Divination",
+    "Human sacrifice"
+  ],
+  "rights": "The source page describes this 1939 English edition as public domain; US rights should be independently checked before reproducing the complete English text.",
+  "full_text_status": "pending",
+  "review_status": "needs_verified_english_edition",
+  "provenance_note": "Loeb 1939 edition is displayed online. Rights review must be separate from locating the source. Published English transcription remains pending exact passage comparison.",
+  "sections": [],
+  "context_notes": [
+    "The bibliographic record is accessible. A complete published English translation is awaiting textual verification."
+  ],
+  "english_edition": {
+    "title": "The Library of History, Loeb Classical Library, vol. III",
+    "translator": "C. H. Oldfather",
+    "publication_year": 1939,
+    "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "Bibliotheca historica V.31–32",
+    "verified_against_source": false
+  },
+  "intake": {
+    "allow_private_text_snapshot": false,
+    "automated_capture": "stage_for_review",
+    "publish_automatically": false
+  }
+}

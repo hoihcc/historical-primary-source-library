@@ -1,0 +1,9 @@
+/data/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Access-Control-Allow-Headers: Content-Type
+  X-Content-Type-Options: nosniff
+
+/assets/*
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff

@@ -1,0 +1,28 @@
+{
+  "id": "vitruvius-architecture-4-5-1",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://lexundria.com/vitr/4.5/cf",
+  "resolved_source_url": "https://lexundria.com/vitr/4.5/cf",
+  "source_page_title": "Vitruvius, On Architecture 4.5",
+  "edition_claim": {
+    "title": "The Architecture of Marcus Vitruvius Pollio, in Ten Books",
+    "translator": "Joseph Gwilt",
+    "publication_year": 1826,
+    "source_url": "https://lexundria.com/vitr/4.5/cf",
+    "text_type": "published_english_translation",
+    "transcribed_unit": "De architectura IV.5.1",
+    "verified_against_source": false
+  },
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "d25471291cc248d5d96309fa04b15126603c522f7236f884841874b29156626f",
+  "text_sha256": "b1aa7d6b1fe66171be7e35e33860e3cd355fdaa96123bdcdb0d58241c88c1b26",
+  "bytes_received": 8736,
+  "text_characters": 3170,
+  "private_text_snapshot_saved": true,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-07T21:13:56.173848+00:00"
+}
