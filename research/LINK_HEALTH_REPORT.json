@@ -1,0 +1,931 @@
+{
+  "checked_at_utc": "2026-11-08T12:00:08.038896+00:00",
+  "note": "Automated link check is a hint, not source-level verification; preserve all original article URLs. Rejected HEAD or unavailable web access does not establish that a historical edition is missing.",
+  "total_unique_urls": 154,
+  "results": [
+    {
+      "url": "https://academic.oup.com/book/1390/chapter-abstract/140718110",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://academic.oup.com/book/32268/chapter-abstract/268468926",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://academic.oup.com/book/47512",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://academic.oup.com/book/50219",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://academic.oup.com/book/58039/chapter-abstract/477482986",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://adfonteslibrary.org/work-council-nicaea-ii",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://ancienttexts.org/library/celtic/ctexts/lebor3.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://art.thewalters.org/object/59.685/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://artsandculture.google.com/asset/tablet-of-shamash/ywF2HlaPKjOdrQ",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://blogs.loc.gov/headlinesandheroes/2021/10/the-origins-of-halloween-traditions/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://bvmm.irht.cnrs.fr/ark:/63955/md21td96kq22",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://canterburymuseums.co.uk/case-contents/becket-chaucer/page/2/",
+      "status": "unconfirmed_network_or_policy",
+      "http_status": null,
+      "diagnostic": "Could not resolve source: canterburymuseums.co.uk"
+    },
+    {
+      "url": "https://cathedralphila.org/about-the-cathedral/",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://ccel.org/ccel/aquinas/summa.SS_Q122_A4.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://ccel.org/ccel/schaff/hcc3/hcc3.iii.vi.v.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://ccel.org/ccel/tertullian/nationes/anf03.iv.viii.i.xiii.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://cdli.earth/cdli-tablet/592",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://celt.ucc.ie/document/T100054/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://celt.ucc.ie/published/T100005A.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://celt.ucc.ie/published/T100005A/text006.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://celt.ucc.ie/published/T100054/text017.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://celt.ucc.ie/published/T106500D/text007.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://clements.umich.edu/halloween-divination/",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A_Select_library_of_Nicene_and_post-Nicene_fathers_of_the_Christian_church._Second_series_(IA_cu31924090834221).pdf",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Book_of_Leinster,_folio_53.jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Caius_Iulius_Caesar,_De_bello_Gallico_%3B_De_bello_civili_%3B_De_bello_Alexandrino_%3B_De_bello_Africo_%3B_De_bello_Hispaniensi_-_btv1b10542010c_(038_of_342).jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Christus_Sol_Invictus.jpeg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Clonycavan_Man.jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Flammarion.jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Inscription_on_the_Vatican_obelisk.jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Pliny,_Naturalis_historia.jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Relief_banquet_Mithra_Sol.jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Roman_coin%3B_nummus_of_Constantine_I,_SOL_INVICTO_COMITI_(FindID_626588).jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Strabon_Rerum_geographicarum_1620.jpg",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://dcc.dickinson.edu/caesar/book-6/chapter-6-16",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://doi.org/10.1017/S0017816026101096",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://doi.org/10.2307/300205",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://egymonuments.gov.eg/archaeological-sites/ayn-shams-city/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIII/Gregory_the_Great/Book_XIII/Letter_1",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?charenc=j&text=t.4.08.01",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1.1",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://finds.org.uk/database/artefacts/record/id/626588",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://greekdoc.github.io/early/i-magnesians.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/caesar-gallic-war-6-16/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/diodorus-library-5-31-32/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/gregory-mellitus-601/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/laodicea-canon-16/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/laodicea-canon-29/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/origen-on-prayer-32/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/pliny-natural-history-30/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/strabo-geography-4-4-4-5/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/tertullian-ad-nationes-1-13/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://historical-primary-source-library.pages.dev/source/vitruvius-architecture-4-5-1/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://lexundria.com/vitr/4.5/cf",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://museicapitolini.comune.roma.it/assetdet/1967",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/1467-9809.12400",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://oracc.museum.upenn.edu/amgg/Listofdeities/UtuShamash/index.html",
+      "status": "unconfirmed_network_or_policy",
+      "http_status": null,
+      "diagnostic": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B%2A.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/4E%2A.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/37%2A.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/37*.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://penelope.uchicago.edu/thayer/e/roman/texts/strabo/4d%2A.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/50024/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo19109018.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://resources.warburg.sas.ac.uk/pdf/ckk120b2235971.pdf",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://royalarchives.org/nikodim_milas/rules_of_the_orthodox_church_volume_2/canons_of_the_council_of_laodicea/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://sanctumnomen.org/magisterium/councils/trent/trent-session-25?lang=en",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 405,
+      "diagnostic": null
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/pliny_younger/10096/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://sophiascriptura.com/fathers/council-laodicea/read/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://source.museum.ie/en-IE/Museums/Archaeology/Exhibitions/Kingship-and-Sacrifice",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://sourcebooks.web.fordham.edu/basis/bede-book1.asp",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://sourcebooks.web.fordham.edu/source/601gregory1-lettertomellitus.asp",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://sourcebooks.web.fordham.edu/source/bede1.asp",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://sourcebooks.web.fordham.edu/source/lat4-c3.asp",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://sourcebooks.web.fordham.edu/source/lat4-c68.asp",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://sourcebooks.web.fordham.edu/source/theodcodeXVI.asp",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://thebookofconcord.org/augsburg-confession/article-xxviii/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://vertical-access.com/projects/cathedral-basilica-of-saints-peter-and-paul/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://viapatrum.org/works/origen-on-prayer/32/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://wellcomecollection.org/works/ezdrd94z",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/1964-1/1964-1-01.pdf",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.arcus-atlantis.org.uk/horizons/irish/echtra-nerai.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.attalus.org/translate/pliny_hn36a.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.basilicasanpietro.va/en/faq/what-does-the-obelisk-in-saint-peters-square-represent",
+      "status": "not_found_check_manually",
+      "http_status": 404,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.basilicasanpietro.va/en/faq/what-does-the-obelisk-in-st-peters-square-represent",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=2+Kings+23%3A4-12&version=KJV",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Daniel+7%3A25&version=KJV",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+12%3A30-31&version=KJV",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.biblegateway.com/passage/?search=Jeremiah+7%3A30&version=KJV",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.britishmuseum.org/blog/thomas-becket-murder-shook-middle-ages",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.britishmuseum.org/collection/object/W_1856-0909-65",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.britishmuseum.org/collection/object/W_1873-0723-1",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.britishmuseum.org/collection/object/W_1881-0428-34",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-the-papacy/medieval-papacy-and-the-jews/43E0EA96651DF8BB7874768D28FD3FA3",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/abs/magic-in-the-middle-ages/necromancy-in-the-clerical-underworld/E6B78B4B269F00B0156E9D18DCB0AF8C",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/abs/rome/christian-foundations/57574DA7AA119C56AC6E1821142D4F8F",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/law-as-religion-religion-as-law/christian-feasts-and-administration-of-roman-justice-in-late-antiquity/1D9097B184571DF08B0CCDCFD09C4601",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/turning-to-christ-communicating-with-the-roman-gods-interpretatio-christiana-and-christian-polytheism-in-the-early-roman-empire/039E3169340A0CDD69A893D1D30A6AEC",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/ritual-myth-doctrine-and-initiation-in-the-mysteries-of-mithras-new-evidence-from-a-cult-vessel/5EFA66008C0F019870563329ACB6E933",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/papers-of-the-british-school-at-rome/article/thursday-dies-iovis-in-the-later-roman-empire/762662203AE6A5DB8D486D7D8D964BD6",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/studies-in-church-history/article/abs/gregory-the-great-and-a-papal-missionary-strategy/260D9C6CE6C15DF0B50FDB026F9536DF",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.ccel.org/ccel/schaff/hcc3.iii.x.ii.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-1000-to-modernity/paul-iv",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.churchofengland.org/prayer-and-worship/worship-texts-and-resources/common-worship/common-material/collects-and-post-7",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.eighteenthcenturypoetry.org/works/cbu86-w0110.shtml",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.globalegyptianmuseum.org/glossary.aspx?id=277",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.jstor.org/stable/10.5325/j.ctt7v69b",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.jstor.org/stable/10.5325/jj.5233075",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.loc.gov/resource/cph.3c10362/",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-15660/coin-nummus/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-29402/st-thomas-becket/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-29409/st-thomas-becket/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-38077/st-thomas-becket/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.museivaticani.va/content/museivaticani/en/eventi-e-novita/iniziative/il-giovedi-dei-musei/2024/domiziano-obelisco-pamphilj.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.museum.ie/en-IE/Museums/Archaeology/Exhibitions/Kingship-and-Sacrifice",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/11045a.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0124.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0126.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/01282.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0304.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/250104.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/25023.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/25024.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/26015.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/30092.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/360209105.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/360211076.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/360213001.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3806.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3814.htm",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/the-liturgy",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lenten-fasting",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D4%3Achapter%3D4%3Asection%3D5",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0001%3Abook%3D6%3Achapter%3D16",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D30",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.psupress.org/books/titles/978-0-271-06033-0.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/0015587X.2023.2282282",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/03044181.2016.1222503",
+      "status": "unconfirmed_bot_or_server_response",
+      "http_status": 403,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.thelatinlibrary.com/justinian/codex3.shtml",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/ii_the_lords_day.index.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/in_brief.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/in_brief.index.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/content/vatican/en/ra/cupolone-lanterna.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/content/vatican/en/ra/meridiana.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/content/vatican/en/ra/obelisco.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.vatican.va/content/vatican/en/ra/obelisco/altre-informazioni.html",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://www.wts.edu/wcf",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    },
+    {
+      "url": "https://yalebooks.yale.edu/book/9780300080773/christianity-and-paganism-in-the-fourth-to-eighth-centuries/",
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "linked-221924cc0e1f8954",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images",
+  "resolved_source_url": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images",
+  "source_page_title": "Canons and Decrees of the Council of Trent/Session XXV/Invocation, Veneration, and on Relics of Saints and Sacred Images - Wikisource, the free online library",
+  "edition_claim": {
+    "source_url": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "2e4bcb65f5300b36a515a10dd767d8f8f55413db148273827c2b6cec671457b3",
+  "text_sha256": "a214833c8d8d3e8508112d839b654e40d10e178f9455fb7cff635a4a9f65b7e4",
+  "bytes_received": 74512,
+  "text_characters": 6466,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-08T12:00:12.536901+00:00"
+}
