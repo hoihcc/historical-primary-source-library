@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-08T12:00:08.038896+00:00",
+  "checked_at_utc": "2026-11-15T12:04:06.173900+00:00",
   "note": "Automated link check is a hint, not source-level verification; preserve all original article URLs. Rejected HEAD or unavailable web access does not establish that a historical edition is missing.",
   "total_unique_urls": 154,
   "results": [
@@ -77,9 +77,9 @@
     },
     {
       "url": "https://canterburymuseums.co.uk/case-contents/becket-chaucer/page/2/",
-      "status": "unconfirmed_network_or_policy",
-      "http_status": null,
-      "diagnostic": "Could not resolve source: canterburymuseums.co.uk"
+      "status": "responded",
+      "http_status": 200,
+      "diagnostic": null
     },
     {
       "url": "https://cathedralphila.org/about-the-cathedral/",

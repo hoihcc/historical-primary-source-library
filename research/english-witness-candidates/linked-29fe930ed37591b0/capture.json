@@ -1,0 +1,24 @@
+{
+  "id": "linked-29fe930ed37591b0",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://www.ccel.org/ccel/schaff/hcc3.iii.x.ii.html",
+  "resolved_source_url": "https://www.ccel.org/ccel/schaff/hcc3.iii.x.ii.html",
+  "source_page_title": "Philip Schaff: History of the Christian Church, Volume III: Nicene and Post-Nicene Christianity. A.D. 311-600 -\n        Christian Classics Ethereal Library",
+  "edition_claim": {
+    "source_url": "https://www.ccel.org/ccel/schaff/hcc3.iii.x.ii.html",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "4d16c2ded4e9fc12e13410f5fb90e13443141f05dc6acaa70b35a1f203eefc04",
+  "text_sha256": "5c6be60b3488d59d8b611c9bd3ddfcc7fa25e898d92ce5085d37c15ae5dbae99",
+  "bytes_received": 59401,
+  "text_characters": 20173,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-15T12:04:10.878293+00:00"
+}
