@@ -1,0 +1,24 @@
+{
+  "id": "linked-371291040bf12b1e",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://www.newadvent.org/fathers/25024.htm",
+  "resolved_source_url": "https://www.newadvent.org/fathers/25024.htm",
+  "source_page_title": "CHURCH FATHERS: Life of Constantine, Book IV (Eusebius)",
+  "edition_claim": {
+    "source_url": "https://www.newadvent.org/fathers/25024.htm",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html",
+  "response_sha256": "9ef466e23f41a012be1ec9f2c735cb6a2ad429becaea3b11bef3e5afc0373556",
+  "text_sha256": "42bc2d1ab0424dff5029f048e80de6b21201f674ded453dd15ce3851ab2d59f4",
+  "bytes_received": 103666,
+  "text_characters": 79026,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-22T12:04:36.018117+00:00"
+}

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-15T12:04:06.173900+00:00",
+  "checked_at_utc": "2026-11-22T12:04:29.767986+00:00",
   "note": "Automated link check is a hint, not source-level verification; preserve all original article URLs. Rejected HEAD or unavailable web access does not establish that a historical edition is missing.",
   "total_unique_urls": 154,
   "results": [
@@ -71,9 +71,9 @@
     },
     {
       "url": "https://bvmm.irht.cnrs.fr/ark:/63955/md21td96kq22",
-      "status": "responded",
-      "http_status": 200,
-      "diagnostic": null
+      "status": "unconfirmed_network_or_policy",
+      "http_status": null,
+      "diagnostic": "<urlopen error timed out>"
     },
     {
       "url": "https://canterburymuseums.co.uk/case-contents/becket-chaucer/page/2/",
@@ -395,9 +395,9 @@
     },
     {
       "url": "https://pinakes.irht.cnrs.fr/notices/cote/50024/",
-      "status": "responded",
-      "http_status": 200,
-      "diagnostic": null
+      "status": "unconfirmed_network_or_policy",
+      "http_status": null,
+      "diagnostic": "<urlopen error timed out>"
     },
     {
       "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo19109018.html",

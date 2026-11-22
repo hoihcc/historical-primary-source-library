@@ -1,0 +1,24 @@
+{
+  "id": "linked-2fbafd901d240c30",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
+  "resolved_source_url": "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
+  "source_page_title": "Article XXVIII. Of Ecclesiastical Power. · BookOfConcord.org",
+  "edition_claim": {
+    "source_url": "https://bookofconcord.org/augsburg-confession/of-ecclesiastical-power/",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html",
+  "response_sha256": "a0445670bcfcec72cf6d56217cb933bc4b015ee0889d89644c3496d8f7c7520a",
+  "text_sha256": "fd1e56cf513a706c69a6195bc1331ee5a9af948a9172b1314c4d4f7b5cc8f887",
+  "bytes_received": 91774,
+  "text_characters": 15866,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-22T12:04:35.899630+00:00"
+}
