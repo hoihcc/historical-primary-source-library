@@ -1,0 +1,24 @@
+{
+  "id": "linked-3b85728ac9433b46",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://sourcebooks.web.fordham.edu/source/bede1.asp",
+  "resolved_source_url": "https://sourcebooks.web.fordham.edu/source/bede1.asp",
+  "source_page_title": "Medieval Sourcebook: Bede on the <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\r\n<title>Internet History Sourcebooks: Medieval Sourcebook",
+  "edition_claim": {
+    "source_url": "https://sourcebooks.web.fordham.edu/source/bede1.asp",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html",
+  "response_sha256": "00f6d7f17e50eee28b1d5b3c3dff6b19f473f35e546ce1c0a82203a24707a91d",
+  "text_sha256": "99dbcf6df4e1922427d6d86753a46a2d1914ec51863e6c4be25cc4eaa49de29a",
+  "bytes_received": 50823,
+  "text_characters": 15564,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-29T12:12:07.714777+00:00"
+}

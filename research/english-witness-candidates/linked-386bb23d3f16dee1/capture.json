@@ -1,0 +1,24 @@
+{
+  "id": "linked-386bb23d3f16dee1",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
+  "resolved_source_url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
+  "source_page_title": "The Orthodox Faith - Volume II - Worship - The Divine Liturgy - The Divine Liturgy - Orthodox Church in America",
+  "edition_claim": {
+    "source_url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html; charset=UTF-8",
+  "response_sha256": "1f8f4141a2956639097fdf6c7a357c23054bf8dca386000434386d7b672e4f25",
+  "text_sha256": "ab4d76b98436590776ed4832c8af26788055430ad3fd6a3f39ffc62dd38b96af",
+  "bytes_received": 20151,
+  "text_characters": 8078,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-11-29T12:12:07.574964+00:00"
+}
