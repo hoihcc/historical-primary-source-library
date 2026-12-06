@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T12:12:01.346518+00:00",
+  "checked_at_utc": "2026-12-06T12:12:04.889719+00:00",
   "note": "Automated link check is a hint, not source-level verification; preserve all original article URLs. Rejected HEAD or unavailable web access does not establish that a historical edition is missing.",
   "total_unique_urls": 154,
   "results": [
@@ -701,9 +701,9 @@
     },
     {
       "url": "https://www.museivaticani.va/content/museivaticani/en/eventi-e-novita/iniziative/il-giovedi-dei-musei/2024/domiziano-obelisco-pamphilj.html",
-      "status": "responded",
-      "http_status": 200,
-      "diagnostic": null
+      "status": "unconfirmed_network_or_policy",
+      "http_status": null,
+      "diagnostic": "Could not resolve source: www.museivaticani.va"
     },
     {
       "url": "https://www.museum.ie/en-IE/Museums/Archaeology/Exhibitions/Kingship-and-Sacrifice",
