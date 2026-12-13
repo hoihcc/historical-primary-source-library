@@ -1,0 +1,24 @@
+{
+  "id": "linked-55516e51914a5351",
+  "status": "downloaded_for_edition_review",
+  "publication_status": "not_approved_for_public_full_text",
+  "verified_english_edition": false,
+  "full_designated_passage_checked": false,
+  "copyright_review_complete": false,
+  "source_url": "https://www.wts.edu/wcf",
+  "resolved_source_url": "https://www.wts.edu/wcf",
+  "source_page_title": "Westminster Confession of Faith | Westminster Theological Seminary",
+  "edition_claim": {
+    "source_url": "https://www.wts.edu/wcf",
+    "text_type": "published_english_translation_pending_verification",
+    "verified_against_source": false
+  },
+  "content_type": "text/html; charset=utf-8",
+  "response_sha256": "ffdb7169cdad94d2eb2af0abad108c5827b0d16fa3819f212b515282b5dbe858",
+  "text_sha256": "fdf694f1081a108e1bd30c939a873a9f4198b91c6f530d40dce0b2b18f6c8e0b",
+  "bytes_received": 162417,
+  "text_characters": 99943,
+  "private_text_snapshot_saved": false,
+  "capture_limitations": "Candidate extraction may contain surrounding site navigation or omit section boundaries; do not publish verbatim without checking the indicated passage against the edition.",
+  "first_captured_utc": "2026-12-13T12:26:45.565466+00:00"
+}
